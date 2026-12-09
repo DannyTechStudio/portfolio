@@ -281,7 +281,7 @@ nav ul {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    width: 75%;
+    width: 70%;
     transition: all 0.3s ease-in-out;
 }
 
@@ -291,6 +291,7 @@ nav ul li {
 
 nav ul li a {
     color: var(--nav-links-color);
+    font-size: 0.95rem;
     text-decoration: none;
     transition: color 0.3s;
     padding: 8px;
@@ -299,6 +300,18 @@ nav ul li a {
 nav ul li a:hover,
 nav ul li a.active {
     color: var(--custom-cyan);
+}
+
+nav ul li a.active {
+    font-weight: 700;
+}
+
+.nav-util-wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 35%;
+    gap: 1rem;
 }
 
 main {
