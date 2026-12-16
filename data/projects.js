@@ -2,604 +2,570 @@
         All Projects Data
 -------------------------------------------*/
 const projectData = {
+  retailprime: {
+    id: "retailprime",
 
-    retailprime: {
-        
-        id: "retailprime",
-        
-        title: "RetailPrime",
-        
-        category: "● Backend Project",
-        
-        shortDescription: "A single-vendor eCommerce backend built with Django REST Framework to streamline online retail operations through secure RESTful APIs, inventory management, and Paystack payment integration. It simplifies product management, shopping cart operations, and order processing while providing a reliable foundation for modern online stores.",
-        
-        longDescription: "It provides RESTful APIs for product management, customer accounts, shopping carts, orders, inventory tracking, Paystack payments, coupons, and product reviews. Designed with security, data integrity, and maintainability in mind, it supports reliable transaction processing and efficient order fulfillment. Its modular architecture enables seamless integration with frontend applications while providing a solid foundation for future growth.",
-        
-        status: "Completed",
-        
-        featured: true,
-        
-        role: "Backend Developer",
-        
-        duration: "6 weeks",
-        
-        year: "2026",
-        
-        projectType: "Personal Project",
+    title: "RetailPrime",
 
-        liveDemo: "",
-        
-        github: "https://github.com/DannyTechStudio/ecommerce_project.git",
+    category: "● Backend Project",
 
-        apiReference: "",
+    shortDescription:
+      "A single-vendor e-commerce backend built with Django REST Framework to streamline online retail operations through secure RESTful APIs, inventory management, and Paystack payment integration. It simplifies product management, shopping cart operations, and order processing while providing a reliable foundation for modern online stores.",
 
-        technologies: [
-            "Python 3.11+",
-            "Django Framework",
-            "Django REST",
-            "MySQL",
-            "JWT Authentication",
-            "Postman Collections",
-            "Git",
-            "GitHub"
-        ],
+    longDescription:
+      "It provides RESTful APIs for product management, customer accounts, shopping carts, orders, inventory tracking, Paystack payments, coupons, and product reviews. Designed with security, data integrity, and maintainability in mind, it supports reliable transaction processing and efficient order fulfillment. Its modular architecture enables seamless integration with frontend applications while providing a solid foundation for future growth.",
 
-        metrics: [
-            {
-                title: "Core Models",
-                value: "12+"
-            },
+    status: "Completed",
 
-            {
-                title: "API Endpoints",
-                value: "30+"
-            },
+    featured: true,
 
-            {
-                title: "Core Features",
-                value: "10+"
-            },
+    role: "Backend Developer",
 
-            {
-                title: "Authentication",
-                value: "JWT"
-            }
-        ],
+    duration: "6 weeks",
 
-        overviewHeading: "Engineering a Unified eCommerce Backend",
-        
-        overview: "RetailPrime demonstrates my ability to design and build production-ready backend systems for modern eCommerce applications. The project was developed with a strong focus on creating a modular and maintainable architecture capable of supporting essential online retail operations, including product management, inventory tracking, shopping carts, order processing, customer interactions, and payments. It emphasizes secure JWT-based authentication, clean RESTful API design, well-structured relational database models, and Paystack payment integration. Beyond implementing individual features, the project reflects my approach to solving real-world backend challenges by separating responsibilities, designing reusable components, and building a system that can be extended as business requirements evolve.",
+    year: "2026",
 
-        problemTitle: "Fragmented Retail Operations",
+    projectType: "Personal Project",
 
-        problem: "Small and medium-sized retailers need a centralized backend capable of managing products, inventory, customers, shopping carts, payments, coupons, reviews, and orders securely without relying on fragmented systems.",
+    liveDemo: "",
 
-        solutionTitle: "A Unified, API-Driven E-commerce Backend",
+    github: "https://github.com/DannyTechStudio/ecommerce_project.git",
 
-        solution: "I designed a modular backend using Django REST Framework that exposes secure REST APIs for every stage of the customer journey, from browsing products to completing Paystack-powered payments and tracking orders.",
+    apiReference: "",
 
-        features: [
-            {
-                title: "JWT Authentication",
-                description: "Secure user authentication using JSON Web Tokens."
-            },
+    technologies: [
+      "Python 3.11+",
+      "Django Framework",
+      "Django REST",
+      "MySQL",
+      "JWT Authentication",
+      "Postman Collections",
+      "Git",
+      "GitHub",
+    ],
 
-            {
-                title: "Product Management",
-                description: "Complete CRUD functionality for products, categories, and images."
-            },
+    metrics: [
+      {
+        title: "Models",
+        value: "12+",
+      },
 
-            {
-                title: "Shopping Cart",
-                description: "Customers can add, update, and remove products before checkout."
-            },
+      {
+        title: "API Endpoints",
+        value: "30+",
+      },
 
-            {
-                title: "Order Processing",
-                description: "End-to-end order creation, tracking, and management."
-            },
+      {
+        title: "Features",
+        value: "10+",
+      },
 
-            {
-                title: "Paystack Integration",
-                description: "Secure online payments through the Paystack payment gateway."
-            },
+      {
+        title: "Authentication",
+        value: "JWT",
+      },
+    ],
 
-            {
-                title: "Inventory Management",
-                description: "Automatic inventory updates based on customer purchases."
-            }
-        ],
+    overviewHeading: "Engineering a Unified eCommerce Backend",
 
-        stack: {
+    overview:
+      "RetailPrime demonstrates my ability to design and build production-ready backend systems for modern eCommerce applications. The project was developed with a strong focus on creating a modular and maintainable architecture capable of supporting essential online retail operations, including product management, inventory tracking, shopping carts, order processing, customer interactions, and payments. It emphasizes secure JWT-based authentication, clean RESTful API design, well-structured relational database models, and Paystack payment integration. Beyond implementing individual features, the project reflects my approach to solving real-world backend challenges by separating responsibilities, designing reusable components, and building a system that can be extended as business requirements evolve.",
 
-            language: [
-                "Python 3.11+",
-            ],
+    problemTitle: "Fragmented Retail Operations",
 
-            framework: [
-                "Django",
-                "Django REST",
-            ],
+    problem:
+      "Small and medium-sized retailers need a centralized backend capable of managing products, inventory, customers, carts, orders, payments, coupons, reviews securely without relying on fragmented systems.",
 
-            database: [
-                "MySQL",
-                "Django ORM Migrations",
-            ],
+    solutionTitle: "A Unified, API-Driven E-commerce Backend",
 
-            authentication: [
-                "SimpleJWT",
-                "Token Refresh Rotation",
-            ],
+    solution:
+      "I designed a modular backend using Django REST Framework that exposes secure REST APIs for every stage of the customer journey, from browsing products to completing Paystack-powered payments and tracking orders.",
 
-            tools: [
-                "Git & GitHub",
-                "Postman Collections",
-                "Draw.io Schematics",
-            ]
+    features: [
+      {
+        title: "JWT Authentication",
+        description: "Secure user authentication using JSON Web Tokens.",
+      },
 
-        },
+      {
+        title: "Product Management",
+        description:
+          "Complete CRUD functionality for products, categories, and images.",
+      },
 
-        architectureType: "3-Tier Implementation",
+      {
+        title: "Shopping Cart",
+        description:
+          "Customers can add, update, and remove products before checkout.",
+      },
 
-        architectureDescription: "RetailPrime follows a layered backend architecture where client applications communicate with Django REST Framework through HTTPS-based REST APIs. Authentication and permission checks protect secured resources before requests reach the appropriate business logic, which manages products, carts, inventory, orders, and payments. The application persists relational data in MySQL and integrates with Paystack for payment processing.",
+      {
+        title: "Order Processing",
+        description: "End-to-end order creation, tracking, and management.",
+      },
 
-        architectureImage: "../images/retailPrime_backend_architecture_design.png",
-        
-        architectureDesignImgAltText: "Retailprime architecture image",
+      {
+        title: "Paystack Integration",
+        description:
+          "Secure online payments through the Paystack payment gateway.",
+      },
 
-        challenges: [
+      {
+        title: "Inventory Management",
+        description: "Automatic inventory updates based on customer purchases.",
+      },
+    ],
 
-            {
-                challenge:
-                    "Designing an extensible database structure capable of supporting products, inventory, orders, payments, coupons, and reviews.",
-            
-                solution:
-                    "Designed normalized relational models with reusable relationships to simplify future expansion."
-            },
-        
-            {
-                challenge:
-                    "Ensuring secure access to protected resources and preventing unauthorized users from accessing sensitive operations.",
-            
-                solution:
-                    "Implemented JWT authentication with permission-based access control across secured endpoints."
-            },
-        
-            {
-                challenge:
-                    "Managing inventory accurately as customers add products to carts, complete purchases, or cancel orders.",
-            
-                solution:
-                    "Designed inventory logic that tracks product availability and updates stock levels as orders are processed."
-            },
-        
-            {
-                challenge:
-                    "Integrating an external payment gateway while keeping payment processing secure and reliable.",
-            
-                solution:
-                    "Integrated Paystack to handle payment processing and structured the payment workflow to verify transactions before completing orders."
-            },
-        
-            {
-                challenge:
-                    "Designing RESTful API endpoints that remain consistent, predictable, and easy for frontend or client applications to consume.",
-            
-                solution:
-                    "Applied REST principles with organized URL structures, appropriate HTTP methods, serializers, and consistent response handling."
-            },
-        
-            {
-                challenge:
-                    "Keeping the backend codebase modular and maintainable as the number of features and API endpoints increased.",
-            
-                solution:
-                    "Organized functionality into reusable components and separated responsibilities across models, serializers, views, authentication, and business logic."
-            },
-        
-            {
-                challenge:
-                    "Verifying that API endpoints behave correctly across successful requests, invalid inputs, authentication failures, and different resource operations.",
-            
-                solution:
-                    "Tested the REST API extensively with Postman to validate endpoints, request data, authentication, responses, and common error scenarios."
-            },
+    stack: {
+      language: ["Python 3.11+"],
 
-            {
-                challenge:
-                    "Managing the relationships between users, carts, products, orders, payments, reviews, and other related resources without creating unnecessary complexity.",
-            
-                solution:
-                    "Used Django's relational modeling capabilities and carefully structured model relationships to maintain data integrity and simplify resource management."
-            },
-        
-        ],       
+      framework: ["Django", "Django REST"],
 
-        contributions: [
-            "Designed the complete database schema.",
+      database: ["MySQL", "Django ORM Migrations"],
 
-            "Built secure RESTful APIs.",
+      authentication: ["SimpleJWT", "Token Refresh Rotation"],
 
-            "Implemented JWT authentication.",
-
-            "Integrated Paystack payment processing.",
-
-            "Developed inventory and order management.",
-
-            "Created reusable serializers and API views.",
-
-            "Tested API endpoints using Postman."
-        ],
-
-        screenshots: [],
-
-        lessons: [
-            "Designing modular applications improves long-term maintainability.",
-
-            "Proper database planning reduces future complexity.",
-
-            "Reusable serializers minimize duplicated code.",
-
-            "Authentication should be considered from the beginning of development."
-        ],
-
-        futureImprovements: [
-            {
-                title: "More Payment Service Integrations",
-
-                description: "Integrate more payment services like FlutterWave, Stripe to expand payment options and accommodate customers with different payment preferences."
-            },
-
-            {
-                title: "Docker Support",
-
-                description: "Containerize the application using Docker to create a consistent, reproducible environment across development, testing, and production."
-            },
-
-            {
-                title: "Redis Caching",
-
-                description: "Implement Redis caching for frequently accessed data, such as product listings, category information, and selected inventory details, to reduce repetitive database queries."
-            },
-
-            {
-                title: "CI/CD Pipeline",
-
-                description: "Implement a Continuous Integration and Continuous Deployment (CI/CD) pipeline to automate code validation, testing, and deployment processes."
-            },
-
-            {
-                title: "Cloud Deployment",
-
-                description: "Deploy RetailPrime to a production-ready cloud environment to make its APIs accessible to frontend applications and users over the internet."
-            }
-
-        ],
+      tools: ["Git & GitHub", "Postman Collections", "Draw.io Schematics"],
     },
 
+    architectureType: "3-Tier Implementation",
 
-    purselens: {
+    architectureDescription:
+      "RetailPrime follows a layered backend architecture where client applications communicate with Django REST Framework through HTTPS-based REST APIs. Authentication and permission checks protect secured resources before requests reach the appropriate business logic, which manages products, carts, inventory, orders, and payments. The application persists relational data in MySQL and integrates with Paystack for payment processing.",
 
-        id: "purselens",
+    architectureImage: "../images/retailPrime_backend_architecture_design.png",
 
-        title: "PurseLens",
+    architectureDesignImgAltText: "Retailprime architecture image",
 
-        category: "● Full-Stack Project",
+    challenges: [
+      {
+        challenge:
+          "Designing an extensible database structure capable of supporting products, inventory, orders, payments, coupons, and reviews.",
 
-        shortDescription: "A personal finance and budgeting app that helps users track transactions, manage budgets, organize expenses and income into categories, and gain financial insights through analytics.",
+        solution:
+          "Designed normalized relational models with reusable relationships to simplify future expansion.",
+      },
 
-        longDescription: "PurseLens is a full-stack personal finance and budgeting application designed to help users take control of their financial activity. The platform provides secure authentication, social login, transaction management, category organization, budgeting, and financial analytics through a Django REST Framework backend and a responsive web frontend.",
+      {
+        challenge:
+          "Ensuring secure access to protected resources and preventing unauthorized users from accessing sensitive operations.",
 
-        status: "In Progress",
+        solution:
+          "Implemented JWT authentication with permission-based access control across secured endpoints.",
+      },
 
-        featured: true,
+      {
+        challenge:
+          "Managing inventory accurately as customers add products to carts, complete purchases, or cancel orders.",
 
-        role: "Full-Stack Developer",
+        solution:
+          "Designed inventory logic that tracks product availability and updates stock levels as orders are processed.",
+      },
 
-        duration: "Ongoing",
+      {
+        challenge:
+          "Integrating an external payment gateway while keeping payment processing secure and reliable.",
 
-        year: "2026",
+        solution:
+          "Integrated Paystack to handle payment processing and structured the payment workflow to verify transactions before completing orders.",
+      },
 
-        projectType: "Personal Project",
+      {
+        challenge:
+          "Verifying that API endpoints behave correctly across successful requests, invalid inputs, authentication failures, and different resource operations.",
 
-        liveDemo: "",
+        solution:
+          "Tested the REST API extensively with Postman to validate endpoints, request data, authentication, responses, and common error scenarios.",
+      },
 
-        github: "https://github.com/DannyTechStudio/purselens_app.git",
+      {
+        challenge:
+          "Managing the relationships between users, carts, products, orders, payments, reviews, and other related resources without creating unnecessary complexity.",
 
-        apiReference: "",
+        solution:
+          "Used Django's relational modeling capabilities and carefully structured model relationships to maintain data integrity and simplify resource management.",
+      },
+    ],
 
-        technologies: [
-            "Python",
-            "Django Framework",
-            "Django REST",
-            "HTML5",
-            "CSS3",
-            "JavaScript ES6+",
-            "MySQL",
-            "JWT(HttpOnly)",
-            "Google OAuth",
-            "Django Allauth",
-            "Postman Collections",
-            "Git",
-            "GitHub"
-        ],
+    contributions: [
+      "Designed a complete database schema ensuring appropriate relationships and constraints.",
 
-        metrics: [
-            {
-                title: "Models",
-                value: "3+"
-            },
+      "Built secure RESTful APIs to support core e-commerce operations.",
 
-            {
-                title: "Endpoints",
-                value: "25+"
-            },
+      "Implemented JWT authentication to secure API access.",
 
-            {
-                title: "Features",
-                value: "10+"
-            },
+      "Integrated Paystack payment processing to support secure payment initiation, verification and related workflows.",
 
-            {
-                title: "Authentication",
-                value: "JWT (HttpOnly)"
-            }
-        ],
+      "Developed inventory and order management to support reliable e-commerce transactions.",
 
-        overviewHeading: "Building Smarter Personal Finance Management",
-        
-        overview: "PurseLens is a full-stack personal finance application built to provide users with a structured and centralized way to manage their financial activity. The application combines a Django and Django REST Framework backend with a web-based frontend to provide functionality for transaction tracking, category management, budgeting, and financial analytics. The backend exposes secure RESTful APIs while the frontend consumes these services to provide an interactive user experience. Authentication is implemented using JWT for API security alongside social authentication capabilities such as Google login. The project focuses not only on CRUD functionality but also on implementing meaningful financial business logic, including budget tracking, spending calculations, remaining balances, and dashboard summaries. As an ongoing personal project, PurseLens reflects my ability to design and develop a complete application across both backend and frontend layers while continuously improving its architecture and functionality.",
+      "Tested API endpoints using Postman to validate endpoint functionality, request and response structures, authentication requirements, error handling, and expected application behavior.",
+    ],
 
-        problemTitle: "Data Fragmentation & Unified Visibility",
-        
-        problem: "Managing personal finances across disconnected spreadsheets, notes, and financial applications can make it difficult to understand spending patterns, monitor budgets, and maintain an accurate picture of one's financial position. Users need a centralized platform where transactions, categories, budgets, and financial insights can be managed in one place.",
-        
-        solutionTitle: "Centralized Ledger & Relational Analytics",
-            
-        solution: "I designed and developed a modular 3-tier financial management application with a Django REST Framework backend and web frontend. The system allows authenticated users to manage transactions, organize financial activity into categories, create budgets, and retrieve calculated financial insights through analytics and dashboard endpoints.",
-        
-        features: [
-            {
-                title: "JWT (HttpOnly)",
-                description: "Secure authentication using JSON Web Tokens to protect user-specific financial resources."
-            },
+    screenshots: [],
 
-            {
-                title: "Transaction Management",
-                description: "Complete CRUD functionality for recording, updating, retrieving, and deleting financial transactions."
-            },
+    lessons: [
+      "Designing modular applications improves long-term maintainability by ensuring components are well-defined and separating responsibilities.",
 
-            {
-                title: "Category Management",
-                description: "Organize income and expenses into structured financial categories for easier tracking and analysis."
-            },
+      "Proper database planning helps prevent data inconsistencies, reduces unnecessary restructuring, and provides a solid foundation for application growth.",
 
-            {
-                title: "Budget Management",
-                description: "Create and manage category-based budgets to monitor planned spending against actual expenses."
-            },
+      "Reusable serializers and shared validation minimize duplicated code, promote consistency and makes the system easier to maintain.",
 
-            {
-                title: "Financial Analytics",
-                description: "Generate calculated financial insights including total income, expenses, budget amounts, spending, and remaining balances."
-            },
+      "Authentication should be considered from the beginning of development to ensure that protected resources are properly managed.",
 
-            {
-                title: "Dashboard Summary",
-                description: "Provide consolidated financial metrics and budget overviews through dedicated analytics endpoints."
-            }
-        ],
+      "Providing appropriate validation and meaningful error responses improves API reliability and helps frontend applications handle unsuccessful requests gracefully."
+    ],
 
-        stack: {
+    futureImprovements: [
+      {
+        title: "More Payment Service Integrations",
 
-            language: [
-                "Python 3.11+",
-                "HTML5 Semantic",
-                "Responsive CSS3",
-                "JavaScript (ES6+)",
-            ],
+        description:
+          "Integrate more payment services like FlutterWave, Stripe to expand payment options and accommodate customers with different payment preferences.",
+      },
 
-            framework: [
-                "Django Framework",
-                "Django REST",
-                "Django CORS Headers",
-            ],
+      {
+        title: "Docker Support",
 
-            database: [
-                "MySQL Server",
-                "Django ORM Migrations",
-            ],
+        description:
+          "Containerize the application using Docker to create a consistent, reproducible environment across development, testing, and production.",
+      },
 
-            authentication: [
-                "SimpleJWT (HttpOnly Secured)",
-                "Google OAuth 2.0",
-                "Django Allauth",
-                "Token Refresh Rotation",
-            ],
+      {
+        title: "Redis Caching",
 
-            tools: [
-                "Git & GitHub",
-                "Postman Collections",
-                "Draw.io Schematics",
-                "Figma Layout Spec",
-            ]
+        description:
+          "Implement Redis caching for frequently accessed data, such as product listings, category information, and selected inventory details, to reduce repetitive database queries.",
+      },
 
+      {
+        title: "CI/CD Pipeline",
+
+        description:
+          "Implement a Continuous Integration and Continuous Deployment (CI/CD) pipeline to automate code validation, testing, and deployment processes.",
+      },
+
+      {
+        title: "Cloud Deployment",
+
+        description:
+          "Deploy RetailPrime to a production-ready cloud environment to make its APIs accessible to frontend applications and users over the internet.",
+      },
+    ],
+  },
+
+  purselens: {
+    id: "purselens",
+
+    title: "PurseLens",
+
+    category: "● Full-Stack Project",
+
+    shortDescription:
+      "A personal finance and budgeting app that helps users track transactions, manage budgets, organize expenses and income into categories, and gain financial insights through analytics.",
+
+    longDescription:
+      "PurseLens is a full-stack personal finance and budgeting application designed to help users take control of their financial activity. The platform provides secure authentication, social login, transaction management, category organization, budgeting, and financial analytics through a Django REST Framework backend and a responsive web frontend.",
+
+    status: "In Progress",
+
+    featured: true,
+
+    role: "Full-Stack Developer",
+
+    duration: "Ongoing",
+
+    year: "2026",
+
+    projectType: "Personal Project",
+
+    liveDemo: "",
+
+    github: "https://github.com/DannyTechStudio/purselens_app.git",
+
+    apiReference: "",
+
+    technologies: [
+      "Python",
+      "Django Framework",
+      "Django REST",
+      "HTML5",
+      "CSS3",
+      "JavaScript ES6+",
+      "MySQL",
+      "JWT(HttpOnly)",
+      "Google OAuth",
+      "Django Allauth",
+      "Postman Collections",
+      "Git",
+      "GitHub",
+    ],
+
+    metrics: [
+      {
+        title: "Models",
+        value: "3+",
+      },
+
+      {
+        title: "Endpoints",
+        value: "25+",
+      },
+
+      {
+        title: "Features",
+        value: "10+",
+      },
+
+      {
+        title: "Auth",
+        value: "JWT (HttpOnly)",
+      },
+    ],
+
+    overviewHeading: "Building Smarter Personal Finance Management",
+
+    overview:
+      "PurseLens is a full-stack personal finance application providing a centralized platform for transaction tracking, category management, budgeting, and financial analytics. Built with Django and Django REST Framework alongside a web frontend, it combines secure RESTful APIs with an interactive user experience. Authentication features include JWT-based API security and Google login. Beyond CRUD operations, the application implements financial business logic for budget monitoring, spending calculations, remaining balances, and dashboard summaries. As an ongoing project, PurseLens demonstrates my ability to design and develop applications across backend and frontend layers while continuously improving functionality and architecture.",
+
+    problemTitle: "Data Fragmentation & Unified Visibility",
+
+    problem:
+      "Managing finances across spreadsheets and disconnected apps makes it difficult to track spending, monitor budgets, and understand financial health. Users need a centralized platform to manage transactions, budgets, and financial insights.",
+
+    solutionTitle: "Centralized Ledger & Relational Analytics",
+
+    solution:
+      "Designed and developed a modular, 3-tier financial management application using Django REST Framework and a web frontend. It enables authenticated users to manage their transactions, categories, budgets, and access financial analytics and insights.",
+
+    features: [
+      {
+        title: "JWT (HttpOnly)",
+        description:
+          "Secure authentication using JSON Web Tokens to protect user-specific financial resources.",
+      },
+
+      {
+        title: "Transaction Management",
+        description:
+          "Complete CRUD functionality for recording, updating, retrieving, and deleting financial transactions.",
+      },
+
+      {
+        title: "Category Management",
+        description:
+          "Organize income and expenses into structured financial categories for easier tracking and analysis.",
+      },
+
+      {
+        title: "Budget Management",
+        description:
+          "Create and manage category-based budgets to monitor planned spending against actual expenses.",
+      },
+
+      {
+        title: "Financial Analytics",
+        description:
+          "Generate financial insights capturing income, expenses, budgets, spending, and remaining balances.",
+      },
+
+      {
+        title: "Dashboard Summary",
+        description:
+          "Provide consolidated financial metrics and budget overviews through dedicated analytics endpoints.",
+      },
+    ],
+
+    stack: {
+      language: [
+        "Python 3.11+",
+        "HTML5 Semantic",
+        "Responsive CSS3",
+        "JavaScript (ES6+)",
+      ],
+
+      framework: ["Django Framework", "Django REST", "Django CORS Headers"],
+
+      database: ["MySQL Server", "Django ORM Migrations"],
+
+      authentication: [
+        "SimpleJWT (HttpOnly Secured)",
+        "Google OAuth 2.0",
+        "Django Allauth",
+        "Token Refresh Rotation",
+      ],
+
+      tools: [
+        "Git & GitHub",
+        "Postman Collections",
+        "Draw.io Schematics",
+        "Figma Layout Spec",
+      ],
+    },
+
+    architectureType: "3-Tier Implementation",
+
+    architectureDescription:
+      "PurseLens follows a 3-tier architectural pattern where the web frontend communicates with the Django REST Framework backend through secure RESTful APIs. <br>Incoming requests to protected resources pass through authentication and permission controls before reaching the application's business logic. The backend handles transaction, category, budget, and analytics operations before interacting with MySQL for persistent data storage. JWT authentication is used for API authorization, while Django Allauth and OAuth provide social authentication capabilities such as Google login. The frontend consumes the backend APIs and presents financial information through the application's web interface.",
+
+    architectureImage: "../images/purselens_backend_architecture_design.png",
+
+    architectureDesignImgAltText: "PurseLens architecture image",
+
+    challenges: [
+        {
+            challenge:
+            "Designing relational data structures that accurately represent users, categories, transactions, and budget relationships.",
+
+            solution:
+            "Created structured Django models with appropriate relationships and constraints to maintain data integrity and support scalability.",
         },
 
-        architectureType: "3-Tier Implementation",
+        {
+            challenge:
+            "Implementing accurate financial calculations for income, expenses, budgets, spending, and remaining balances.",
 
-        architectureDescription: "PurseLens follows a 3-tier architectural pattern where the web frontend communicates with the Django REST Framework backend through secure RESTful APIs. <br>Incoming requests to protected resources pass through authentication and permission controls before reaching the application's business logic. The backend handles transaction, category, budget, and analytics operations before interacting with MySQL for persistent data storage. JWT authentication is used for API authorization, while Django Allauth and OAuth provide social authentication capabilities such as Google login. The frontend consumes the backend APIs and presents financial information through the application's web interface.",
-        
-        architectureImage: "../images/purselens_backend_architecture_design.png",
+            solution:
+            "Developed backend calculation logic that aggregates transaction and budget data to generate reliable financial summaries.",
+        },
 
-        architectureDesignImgAltText: "PurseLens architecture image",
+        {
+            challenge:
+            "Ensuring users can access and modify only their own financial information and resources.",
 
-        challenges: [
+            solution:
+            "Implemented authentication and permission controls to protect user-specific resources and prevent unauthorized data access.",
+        },
 
-            {
-                challenge:
-                    "Designing a relational data structure that accurately represents the relationships between users, categories, transactions, and budgets.",
+        {
+            challenge:
+            "Managing relationships between budget allocations and actual transaction spending across financial categories.",
 
-                solution:
-                    "Designed structured Django models with appropriate relationships and constraints to maintain data integrity while keeping the financial resources easy to query and extend."
-            },
+            solution:
+            "Implemented category-based budgeting logic to compare actual spending against allocations and calculate remaining balances.",
+        },
 
-            {
-                challenge:
-                    "Implementing financial calculations that accurately reflect income, expenses, budgets, spending, and remaining balances.",
+        {
+            challenge:
+            "Maintaining financial data accuracy while preventing inconsistent calculations across different API responses.",
 
-                solution:
-                    "Implemented backend calculation logic that aggregates transaction and budget data to generate reliable financial summaries and analytics."
-            },
+            solution:
+            "Centralized financial calculations to ensure consistent metrics across API responses using underlying transaction and budget data.",
+        },
 
-            {
-                challenge:
-                    "Ensuring users can only access and modify their own financial information.",
+        {
+            challenge:
+            "Designing predictable RESTful endpoints that frontend applications can consume efficiently and consistently.",
 
-                solution:
-                    "Applied authentication and permission controls to protect user-specific resources and prevent unauthorized access to financial data."
-            },
+            solution:
+            "Applied REST principles, resource-based URLs, HTTP methods, serializers, and validation to ensure consistent API interactions.",
+        },  
+    ],
 
-            {
-                challenge:
-                    "Managing the relationship between budgets and actual transaction spending.",
+    contributions: [
+      "Designed the database schema and financial data relationships.",
 
-                solution:
-                    "Designed the budgeting logic around financial categories so actual spending can be compared against defined budget amounts and remaining balances can be calculated dynamically."
-            },
+      "Built the RESTful API using Django REST Framework.",
 
-            {
-                challenge:
-                    "Handling financial data accurately while avoiding inconsistent calculations across different API responses.",
+      "Implemented JWT-based authentication and protected resources.",
 
-                solution:
-                    "Centralized financial calculations and structured the API responses so related financial metrics are derived consistently from the underlying transaction and budget data."
-            },
+      "Developed transaction management functionality.",
 
-            {
-                challenge:
-                    "Designing RESTful endpoints that remain predictable and easy for frontend applications to consume.",
+      "Implemented category management functionality.",
 
-                solution:
-                    "Applied REST principles with resource-based URL structures, appropriate HTTP methods, serializers, validation, and consistent API response handling."
-            },
+      "Developed budget creation and management functionality.",
 
-            {
-                challenge:
-                    "Testing different financial scenarios such as income, expenses, overspending, remaining budgets, and invalid requests.",
+      "Implemented financial analytics and dashboard calculations.",
 
-                solution:
-                    "Used Postman to test API endpoints, authentication flows, request validation, CRUD operations, and financial calculations across different scenarios."
-            },
+      "Created reusable serializers and API views.",
 
-            {
-                challenge:
-                    "Keeping the backend maintainable as transaction management, budgeting, and analytics functionality were introduced.",
+      "Tested API endpoints and financial scenarios using Postman.",
+    ],
 
-                solution:
-                    "Separated responsibilities across Django applications, models, serializers, views, and business logic to keep individual components focused and reusable."
-            }
+    screenshots: [],
 
-        ],
+    lessons: [
+      "Designed the database schema and financial data relationships.",
 
-        contributions: [
-            "Designed the database schema and financial data relationships.",
+      "Designed reliable schemas for interconnected financial data.",
 
-            "Built the RESTful API using Django REST Framework.",
+      "Separated business logic from basic CRUD operations.",
 
-            "Implemented JWT-based authentication and protected resources.",
+      "Maintained financial accuracy through consistent validation and calculations.",
 
-            "Developed transaction management functionality.",
+      "Designed clear APIs for seamless frontend integration.",
 
-            "Implemented category management functionality.",
+      "Prioritized authentication and data ownership for financial security.",
 
-            "Developed budget creation and management functionality.",
+      "Integrated multiple authentication strategies with consistent identity management.",
 
-            "Implemented financial analytics and dashboard calculations.",
+      "Connected frontend and backend systems through full-stack development.",
 
-            "Created reusable serializers and API views.",
+      "Implemented meaningful business rules beyond basic CRUD operations.",
+    ],
 
-            "Tested API endpoints and financial scenarios using Postman."
-        ],
+    futureImprovements: [
+      {
+        title: "Advanced Financial Analytics",
 
-        screenshots: [],
+        description:
+          "Add more detailed spending trends, income-versus-expense analysis, category breakdowns, and historical financial comparisons.",
+      },
 
-        lessons: [
-            "Designed the database schema and financial data relationships.",
+      {
+        title: "PostgreSQL Migration",
 
-            "Designed reliable schemas for interconnected financial data.",
+        description:
+          "Move the production database from MySQL to PostgreSQL to support a more deployment-oriented production environment.",
+      },
 
-            "Separated business logic from basic CRUD operations.",
+      {
+        title: "Extended OAuth Providers",
 
-            "Maintained financial accuracy through consistent validation and calculations.",
+        description:
+          "Expand social authentication beyond Google by supporting additional providers such as Apple, Facebook, LinkedIn, and other configured OAuth providers.",
+      },
 
-            "Designed clear APIs for seamless frontend integration.",
+      {
+        title: "Recurring Transactions",
 
-            "Prioritized authentication and data ownership for financial security.",
+        description:
+          "Support recurring income and expenses such as salaries, subscriptions, rent, and utility payments.",
+      },
 
-            "Integrated multiple authentication strategies with consistent identity management.",
+      {
+        title: "Notifications & Alerts",
 
-            "Connected frontend and backend systems through full-stack development.",
+        description:
+          "Notify users when they approach or exceed their budget limits or when important financial events occur.",
+      },
 
-            "Implemented meaningful business rules beyond basic CRUD operations."
-        ],
+      {
+        title: "Docker Support",
 
-        futureImprovements: [
-            {
-                title: "Advanced Financial Analytics",
+        description:
+          "Containerize the application to provide a consistent development and deployment environment.",
+      },
 
-                description: "Add more detailed spending trends, income-versus-expense analysis, category breakdowns, and historical financial comparisons."
-            },
+      {
+        title: "Redis Caching",
 
-            {
-                title: "PostgreSQL Migration",
+        description:
+          "Cache frequently requested analytics and dashboard data to improve API response times.",
+      },
 
-                description: "Move the production database from MySQL to PostgreSQL to support a more deployment-oriented production environment."
-            },
-            
-            {
-                title: "Extended OAuth Providers",
-                
-                description: "Expand social authentication beyond Google by supporting additional providers such as Apple, Facebook, LinkedIn, and other configured OAuth providers."
-            },
+      {
+        title: "CI/CD Pipeline",
 
-            {
-                title: "Recurring Transactions",
+        description:
+          "Automate testing, validation, and deployment workflows using a continuous integration and delivery pipeline.",
+      },
 
-                description: "Support recurring income and expenses such as salaries, subscriptions, rent, and utility payments."
-            },
+      {
+        title: "Cloud Deployment",
 
-            {
-                title: "Notifications & Alerts",
-
-                description: "Notify users when they approach or exceed their budget limits or when important financial events occur."
-            },
-
-            {
-                title: "Docker Support",
-
-                description: "Containerize the application to provide a consistent development and deployment environment."
-            },
-
-            {
-                title: "Redis Caching",
-
-                description: "Cache frequently requested analytics and dashboard data to improve API response times."
-            },
-
-            {
-                title: "CI/CD Pipeline",
-
-                description: "Automate testing, validation, and deployment workflows using a continuous integration and delivery pipeline."
-            },
-
-            {
-                title: "Cloud Deployment",
-
-                description: "Deploy the API and database infrastructure to a production cloud environment."
-            }
-
-        ]
-
-    },
+        description:
+          "Deploy the API and database infrastructure to a production cloud environment.",
+      },
+    ],
+  },
 };
