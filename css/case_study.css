@@ -2,7 +2,7 @@
     --custom-black: #090909;
     --body-bg-color: #040112;
     --text-color: #c6c6c7;
-    --faded-text: #a7a6a683;
+    --faded-text: #c5c4c483;
     --blue-deep: rgb(10, 10, 90);
     --custom-cyan: #00D8F5;
     --custom-cyan-hover: #02bfd8;
@@ -14,9 +14,13 @@
     --nav-drop-shadow-color: rgba(200, 185, 185, 0.11);
     --faded-bg: rgba(200, 185, 185, 0.11);
     --faded-bg-2: #393b3f2f;
+    --contrast-bg: #090b1e;
+    --contrast-bg-2: #d7dce107;
     --faded-bg-hover: rgba(220, 205, 205, 0.11);
     --faded-border-color: #ffffff1c;
     --border-color: rgba(225, 225, 225, 0.234);
+    --border-color-2: rgba(225, 225, 225, 0.319);
+    --faded-border-color: rgb(212, 212, 250);
     --form-bg-color: rgba(225, 225, 225, 0.51);
     --form-btn-bg-color: #4f7992;
     --input-bg-color: #c2d8ff;
@@ -47,9 +51,13 @@
     --nav-drop-shadow-color: rgba(12, 11, 11, 0.11);
     --faded-bg: rgba(12, 11, 11, 0.11);
     --faded-bg-2: #f0f4ff;
+    --contrast-bg: #e8eaf89a;
+    --contrast-bg-2: #d9ddf359;
     --faded-bg-hover: rgba(65, 61, 61, 0.11);
     --faded-border-color: #00000012;
     --border-color: rgba(0, 0, 0, 0.14);
+    --border-color-2: rgba(15, 18, 26, 0.307);
+    --faded-border-color: rgb(212, 212, 250);
     --form-bg-color: rgba(255, 255, 255, 0.85);
     --form-btn-bg-color: #3F6F88;
     --input-bg-color: #EEF4FA;
@@ -97,7 +105,7 @@ h3 {
 }
 
 a {
-    font-size: 1rem;
+    font-size: 0.85rem;
 }
 
 p {
@@ -146,10 +154,10 @@ header {
     padding-bottom: 0;
 }
 
-.home-link {
+.nav-title {
     text-decoration: none;
-    font-size: 1.8rem;
-    font-weight: 600;
+    font-size: 1.5rem;
+    font-weight: 700;
     color: var(--custom-cyan);
 }
 
@@ -239,19 +247,37 @@ main {
     gap: 2rem;
 }
 
+main section:nth-child(odd) {
+    background-color: var(--body-bg-color);
+}
+
+main section:nth-child(even) {
+    background-color: #090b1e;
+    background-color: var(--contrast-bg);
+}
+
 section {
-    width: 80%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     padding: 100px 0;
 }
 
-h1, h2, h3 {
-    color: var(--custom-cyan);
+.section-content-wrapper {
+    width: 80%;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--text-color);
 }
 
 p {
     color: var(--text-color);
     line-height: 1.5;
-    font-size: 18px;
+    font-size: 16px;
 }
 
 .hero-section {
@@ -271,25 +297,23 @@ p {
     align-items: flex-start;
 }
 
-.hero-content-wrapper span {
+.hero-content-wrapper .project-category {
     width: max-content;
     padding: 2px 12px;
     font-size: 14px;
-    font-weight: 500;
-    color: var(--custom-orange);
-    background-color: rgba(248, 181, 57, 0.119);
-    border: 1px solid rgba(250, 173, 29, 0.353);
-    border-radius: 50px;
+    font-weight: 600;
+    text-transform: uppercase;
+    color: var(--custom-cyan);
 }
 
 .hero-content-wrapper h1 {
-    color: var(--custom-cyan);
+    color: var(--text-color);
     font-size: 3.2rem;
 }
 
 .hero-content-wrapper .project-description {
-    width: 100%;
-    font-size: 1.3rem;
+    width: 90%;
+    font-size: 16px;
     line-height: 1.5;
     padding: 5px 0;
     color: var(--text-color);
@@ -310,6 +334,11 @@ p {
 }
 
 .tech-pill {
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 50px;
+    background-color: var(--faded-bg-2);
+    font-size: 12px;
     width: max-content;
     padding: 2px 10px;
 }
@@ -328,7 +357,7 @@ p {
     gap: 0.3rem;
     text-decoration: none;
     padding: 8px 20px;
-    border-radius: 10px;
+    border-radius: 8px;
     transition: all 0.3s ease;
     cursor: pointer;
 }
@@ -347,9 +376,11 @@ p {
     border: none;
     color: white;
     background-color: var(--custom-orange);
+    transition: transform 0.3s ease;
 }
 
 .cta-btn.main:hover {
+    transform: translateY(-2px);
     background-color: var(--custom-orange-hover);
 }
 
@@ -365,6 +396,7 @@ p {
     justify-content: flex-start;
     gap: 2rem;
     padding: 0;
+    margin-top: 1rem;
     border-top: 1px solid var(--border-color);
 }
 
@@ -400,33 +432,38 @@ p {
 
 .metric-title,
 .meta-card .meta-label {
-    font-size: 1rem;
+    font-size: 14px;
     font-weight: 600;
     color: var(--faded-text);
+    text-transform: uppercase;
 }
 
 .metric-card-descritpion,
 .meta-card .meta-value {
     font-weight: 700;
     color: var(--custom-cyan);
-    font-size: 1.2rem;
+    color: var(--text-color);
+    font-size: 1rem;
 }
 
 .meta-card .meta-value {
-    font-size: 1.125rem;
+    font-size: 1rem;
 }
-    
+
 .problem-solution-wrapper {
-    width: 80%;
+    width: 90%;
     display: flex;
-    align-items: center;
+    align-items: flex-start;
     justify-content: space-between;
-    gap: 2rem;
+    gap: 4rem;
+
 }
 
 .problem-card,
 .solution-card {
     width: max-content;
+    height: auto;
+    height: max-content;
     padding: 15px 20px;
     display: flex;
     flex-direction: column;
@@ -449,24 +486,33 @@ p {
     display: flex;
     align-items: center;
     gap: 0.3rem;
-    padding: 5px;
+    padding: 5px 8px;
+    font-size: 12px;
+    border: 1px solid;
+    border-radius: 50px;
 }
 
 .problem-card span {
-    color: #f31414;
+    color: #ff0101;
+    background-color: #f8575731;
+    border-color: #f998985a;
 }
 
 .solution-card span {
-    color: #00fb00;
+    color: #08b308;
+    background-color: #8cf98c4f;
+    border-color: #80fe805e;
 }
 
 .problem-card h2,
 .solution-card h2 {
-    color: var(--custom-cyan);
+    font-size: 1.5rem;
+    color: var(--text-color);
 }
 
 .problem-card p,
 .solution-card p {
+    font-size: 1rem;
     color: var(--text-color);
 }
 
@@ -476,34 +522,34 @@ p {
     align-items: center;
     justify-content: center;
     padding: 20px 0;
-    background-color: var(--faded-bg-2);
 }
 
 .overview-wrapper {
-    width: 80%;
+    width: 100%;
     padding: 20px 0;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     gap: 1rem;
+    margin-top: 3rem;
 }
 
 .section-badge {
     padding: 3px 8px;
     font-size: 14px;
-    font-weight: 500;
-    color: var(--custom-orange);
-    background-color: rgba(248, 181, 57, 0.119);
-    border: 1px solid rgba(250, 173, 29, 0.353);
-    border-radius: 50px;
+    font-weight: 600;
+    margin-bottom: 0;
+    text-transform: uppercase;
+    color: var(--custom-cyan);
 }
 
 .overview-wrapper p {
-    width: 90%;
-    padding: 20px;
+    width: 75%;
+    padding: 40px 20px;
+    line-height: 1.5;
     border-radius: 10px;
     color: var(--text-color);
-    background-color: var(--body-bg-color);
+    background-color: var(--faded-bg-2);
 }
 
 .architecture-section {
@@ -526,6 +572,7 @@ p {
     width: 45%;
     object-fit: cover;
     object-position: center;
+    aspect-ratio: 2 / 1;
     border-radius: 5px;
     border: 1px solid var(--border-color);
     box-shadow: 2px 4px 6px var(--faded-bg);
@@ -536,10 +583,10 @@ p {
     transform: scale(1.02);
 }
 
-#features-section,
+.features-section,
 .tech-stack-section,
-#challenges-section,
-#future-section {
+.challenges-section,
+.future-section {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -549,26 +596,32 @@ p {
 
 .features-section h2,
 .tech-stack-section h2 {
-    color: var(--custom-cyan);
+    color: var(--text-color);
 }
 
-.features-grid,
-.tech-grid {
+.features-grid {
     width: 100%;
     display: grid;
     gap: 20px;
+}
+
+.tech-grid {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+    width: 80%;
+    padding: 20px 10px;
+    border: 1px solid var(--border-color-2);
+    border-radius: 10px;
+    background-color: var(--contrast-bg-2);
 }
 
 .features-grid {
     grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
 }
 
-.tech-grid {
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-}
-
-.feature-card,
-.stack-card {
+.feature-card {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
@@ -581,8 +634,15 @@ p {
     transition: transform 0.3s ease-in-out;
 }
 
-.feature-card:hover,
-.stack-card:hover{
+.stack-card {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding: 5px;
+    width: 100%;
+}
+
+.feature-card:hover {
     transform: translateY(-2px);
 }
 
@@ -591,31 +651,46 @@ p {
     display: flex;
     align-items: center;
     gap: 0.5rem;
+    font-size: 1rem;
+}
+
+.feature-card h3 {
     color: var(--custom-cyan);
 }
 
-.feature-card h3 svg,
+.stack-card h3 {
+    width: 15%;
+    color: var(--text-color);
+}
+
 .stack-card h3 svg {
     padding: 5px;
     border: 1px solid var(--border-color);
     border-radius: 5px;
     color: var(--custom-cyan);
     background-color: var(--faded-border-color);
+    background-color: var(--faded-bg);
 }
 
 .feature-card p {
     font-size: 0.9rem;
-} 
-
-.stack-card ul li {
-    color: var(--text-color);
-    line-height: 1.5;
 }
 
-.stack-card ul {
-    padding: 10px 20px;
+.stack-card .stack-pills-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: 80%;
+}
+
+.stack-card .stack-pills-wrapper span {
+    padding: 2px 8px;
     gap: 1rem;
-    list-style: disc;
+    font-size: 12px;
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+    border-radius: 50px;
+    background-color: var(--faded-bg);
 }
 
 .challenge-grid {
@@ -626,13 +701,14 @@ p {
 }
 
 .chal-solu-wrapper {
-    height: max-content;
+    height: auto;
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 10px;
     padding: 10px;
     border: 1px solid var(--faded-border-color);
+    background-color: var(--faded-bg-2);
     border-radius: 10px;
     box-shadow: 2px 4px 10px rgba(255, 255, 255, 0.077);
     transition: transform 0.3s ease-in-out;
@@ -651,43 +727,24 @@ p {
     gap: 10px;
     padding: 10px;
     border-radius: 10px;
-    background-color: var(--faded-bg-2);
 }
 
 .challenge-card h3,
 .sol-card h3 {
-    display: flex;
-    align-items: center;
-    gap: 0.3rem;
     font-size: 1rem;
-    padding: 5px 10px;
 }
 
 .challenge-card h3 {
-    border-radius: 50px;
-    border: 1px solid rgba(246, 21, 21, 0.405);
-    background-color: rgba(246, 21, 21, 0.152);
+    color: rgba(238, 5, 5, 0.879);
 }
 
 .sol-card h3 {
-    border-radius: 50px;
-    border: 1px solid rgba(42, 247, 23, 0.54);
-    background-color: rgba(42, 247, 23, 0.178);
-}
-
-.challenge-card h3,
-.challenge-card h3 svg {
-    color: rgba(219, 3, 3, 0.879);
-}
-
-.sol-card h3,
-.sol-card h3 svg {
-    color: rgb(19, 159, 6);
+    color: rgb(27, 225, 9);
 }
 
 .chal-details,
 .solu-details {
-    font-size: 1rem;
+    font-size: 14PX;
 }
 
 .contributions-lessons-wrapper {
@@ -695,15 +752,19 @@ p {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
-    gap: 1rem;
+    gap: 2rem;
 }
 
 .contributions-wrapper {
-    width: 48%;
+    width: auto;
+    width: 50%;
+    height: auto;
 }
 
 .lessons-wrapper {
+    width: auto;
     width: 50%;
+    height: auto;
 }
 
 .contributions-wrapper,
@@ -723,7 +784,7 @@ p {
 .contributions-list li::marker,
 .lessons-list li::marker {
     color: green;
-    font-size: 1.2em;
+    font-size: 1em;
 }
 
 .contributions-list,
@@ -769,6 +830,8 @@ p {
     align-items: center;
     justify-content: center;
     gap: 2rem;
+    padding: 20px 0;
+    border: 1px solid white;
 }
 
 .project-nav button {
@@ -779,7 +842,7 @@ p {
     text-align: center;
     gap: 5px;
     padding: 10px 15px;
-    font-size: 1rem;
+    font-size: 0.8rem;
     color: white;
     border: none;
     border-radius: 5px;
@@ -834,27 +897,37 @@ footer {
     display: flex;
     align-items: flex-start;
     justify-content: space-between;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border-color-2);
 }
 
 .footer-project-details p {
     width: 60%;
-    font-size: 1.125rem;
+    font-size: 1rem;
     color: var(--text-color);
 }
 
 footer .nav-links-list p {
     font-weight: bold;
-    color: var(--blue-deep);
+    color: var(--faded-text);
 }
 
 footer .nav-links-list {
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 0.5rem;
+    gap: 0.3rem;
 }
 
-footer p {
-    font-size: 1rem;
+footer .nav-links-list li,
+footer .nav-links-list li a {
+    padding: 0;
+    font-size: 0.9rem;
+}
+
+footer .copyright-text,
+footer .copyright-text span {
+    font-size: 0.9rem;
     color: var(--faded-text);
+    padding-top: 1rem;
 }
