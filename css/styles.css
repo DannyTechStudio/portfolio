@@ -105,11 +105,11 @@ a:hover {
 
 h1 {
     color: var(--text-color);
-    font-size: 4rem;
+    font-size: 3.8rem;
 }
 
 h2 {
-    font-size: 2.8rem;
+    font-size: 2.5rem;
 }
 
 h3 {
@@ -195,7 +195,7 @@ header {
     justify-content: center;
     gap: 0;
     font-size: 1.5rem;
-    font-weight: 900;
+    font-weight: 800;
 }
 
 .title-part-one {
@@ -308,7 +308,7 @@ nav ul li a.active {
 }
 
 nav ul li a.active {
-    font-weight: 700;
+    font-weight: 600;
 }
 
 .nav-util-wrapper {
@@ -404,8 +404,9 @@ section {
 .cta-link-container {
     display: flex;
     align-items: center;
-    justify-content: space-between;
-    width: 65%;
+    justify-content: flex-start;
+    width: 85%;
+    gap: 1rem;
 }
 
 .cta-link-container a {
@@ -720,17 +721,17 @@ section {
 }
 
 .service-card h3 {
-    color: var(--custom-cyan);
+    color: var(--text-color);
 }
 
 .service-card svg {
     width: 2.5rem;
     height: 2.5rem;
-    padding: 8px;
-    color: var(--custom-cyan);
+    padding: 10px;
+    color: var(--text-color);
     border: 1px solid var(--faded-border-color);
     border-radius: 10px;
-    background-color: var(--faded-border-color);
+    background-color: var(--h2-bg-color);
 }
 
 .section-headline-wrapper {
@@ -813,7 +814,7 @@ section {
 }
 
 .skill-card h3 {
-    color: var(--custom-cyan);
+    color: var(--text-color);
 }
 
 .skill-list li {
@@ -921,7 +922,7 @@ section {
 }
 
 .project-details-wrapper h3 {
-    color: var(--custom-cyan);
+    color: var(--text-color);
 }
 
 .stack-wrapper {
@@ -1029,7 +1030,7 @@ section {
 }
 
 .cert-details-wrapper h3 {
-    color: var(--custom-cyan);
+    color: var(--text-color);
     width: 100%;
     text-wrap: wrap;
 }
@@ -1041,7 +1042,7 @@ section {
 }
 
 .cert-details-wrapper p {
-    color: var(--custom-cyan);
+    color: var(--text-color);
 }
 
 #contact {
@@ -1102,11 +1103,11 @@ section {
 }
 
 .contact-details-wrapper strong {
-    color: var(--custom-cyan);
+    color: var(--text-color);
 }
 
 .contact-service-wrapper h3 {
-    color: var(--custom-cyan);
+    color: var(--text-color);
 }
 
 .contact-service-wrapper ul {
@@ -1127,7 +1128,7 @@ section {
 }
 
 .contact-socials-wrapper h3 {
-    color: var(--custom-cyan);
+    color: var(--text-color);
     margin: 0;
 }
 
@@ -1206,7 +1207,7 @@ form {
 
 .form-headline-wrapper h3 {
     font-weight: 900;
-    color: var(--custom-cyan);
+    color: var(--text-color);
     padding: 20px 0;
     margin-bottom: 0;
 }
