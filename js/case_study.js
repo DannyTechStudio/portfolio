@@ -2,36 +2,51 @@
         Element References
 ----------------------------------------------*/ 
 const projectCategory = document.getElementById("project-category");
+
+const navTitle = document.getElementById("nav-title");
+
 const projectTitle = document.getElementById("project-title");
+
 const shortDescription = document.getElementById("short-description");
+
 const longDescription = document.getElementById("long-description");
 
 const livePrevLink = document.getElementById("live-preview-link");
+
 const githubRepoLink = document.getElementById("github-repo-link");
+
 const apiRefLink = document.getElementById("api-ref-link");
 
 const caseStudyHeroImg = document.getElementById("case-study-hero-img");
 
 const projectMeta = document.querySelector("#project-meta");
+
 const techPills = document.querySelector("#technology-pills");
 
 const metricsGrid = document.querySelector("#metrics-grid");
 
 const problemTitle = document.getElementById("problem-title");
+
 const problem = document.querySelector("#problem");
 
 const solutionTitle = document.getElementById("solution-title");
+
 const solution = document.querySelector("#solution");
 
 const overviewHeading = document.getElementById("overview-heading")
+
 const projectOverview = document.getElementById("overview");
 
 const featureGrid = document.querySelector("#features-grid");
 
 const languageList = document.querySelector("#language-list");
+
 const frameworkList = document.querySelector("#framework-list");
+
 const databaseList = document.querySelector("#database-list");
+
 const authList = document.querySelector("#authentication-list");
+
 const toolsList = document.querySelector("#tools-list");
 
 const challengeSoluGrid = document.querySelector("#challenge-grid");
@@ -43,10 +58,13 @@ const lessonsList = document.querySelector("#lessons-list");
 const futureGrid = document.querySelector("#future-grid");
 
 const architectureType = document.getElementById("architecture-type");
+
 const architectureDescription = document.querySelector("#architecture-description");
+
 const architectureDesignImg = document.querySelector("#architecture-image");
 
-const footerTitleLink = document.getElementById("title-link");
+const footerTitle = document.getElementById("footer-title");
+
 const footerProjectDescription = document.getElementById("project-small-desc");
 
 const projectYear = document.querySelector("#year");
@@ -54,7 +72,9 @@ const projectYear = document.querySelector("#year");
 
 // Data Searching
 const urlparams = new URLSearchParams(window.location.search);
+
 const projectId = urlparams.get("project");
+
 const currentProject = projectData[projectId];
 
 if (currentProject) {
@@ -71,6 +91,8 @@ if (currentProject) {
 function renderProjectInfo() {
     projectCategory.textContent = currentProject.category;
     
+    navTitle.textContent = currentProject.title;
+
     projectTitle.textContent = currentProject.title;
     
     shortDescription.textContent = currentProject.shortDescription;
@@ -287,8 +309,8 @@ function renderProjectProgLangList() {
 
     currentProject.stack.language.forEach(lang => {
 
-        const langListItem = document.createElement("li");
-        langListItem.classList.add("lang-list-item");
+        const langListItem = document.createElement("span");
+        langListItem.classList.add("stack-pill");
         langListItem.textContent = lang;
         
         languageList.appendChild(langListItem);
@@ -307,8 +329,8 @@ function renderProjectStackFramework() {
 
     currentProject.stack.framework.forEach(fw => {
 
-        const frameworkItem = document.createElement("li");
-        frameworkItem.classList.add("framework-item");
+        const frameworkItem = document.createElement("span");
+        frameworkItem.classList.add("stack-pill");
         frameworkItem.textContent = fw;
 
         frameworkList.appendChild(frameworkItem);
@@ -327,8 +349,8 @@ function renderProjectStackDB() {
 
     currentProject.stack.database.forEach(db => {
 
-        const databaseItem = document.createElement("li");
-        databaseItem.classList.add("database-item");
+        const databaseItem = document.createElement("span");
+        databaseItem.classList.add("stack-pill");
         databaseItem.textContent = db;
 
         databaseList.appendChild(databaseItem);
@@ -347,8 +369,8 @@ function renderProjectStackAuth() {
 
     currentProject.stack.authentication.forEach(auth => {
 
-        const authItem = document.createElement("li");
-        authItem.classList.add("auth-item");
+        const authItem = document.createElement("span");
+        authItem.classList.add("stack-pill");
         authItem.textContent = auth;
 
         authList.appendChild(authItem);
@@ -367,8 +389,8 @@ function renderProjectStackTools() {
     
     currentProject.stack.tools.forEach(tool => {
         
-        const toolItem = document.createElement("li");
-        toolItem.classList.add("tool-item");
+        const toolItem = document.createElement("span");
+        toolItem.classList.add("stack-pill");
         toolItem.textContent = tool;
 
         toolsList.appendChild(toolItem);
@@ -394,14 +416,7 @@ function renderProjectChalSol() {
         challengeCard.classList.add("challenge-card");
         
         const challengeTitle = document.createElement("h3");
-        challengeTitle.innerHTML = `
-            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" class="bi bi-exclamation-triangle" viewBox="0 0 16 16">
-                <path d="M7.938 2.016A.13.13 0 0 1 8.002 2a.13.13 0 0 1 .063.016.15.15 0 0 1 .054.057l6.857 11.667c.036.06.035.124.002.183a.2.2 0 0 1-.054.06.1.1 0 0 1-.066.017H1.146a.1.1 0 0 1-.066-.017.2.2 0 0 1-.054-.06.18.18 0 0 1 .002-.183L7.884 2.073a.15.15 0 0 1 .054-.057m1.044-.45a1.13 1.13 0 0 0-1.96 0L.165 13.233c-.457.778.091 1.767.98 1.767h13.713c.889 0 1.438-.99.98-1.767z"/>
-                <path d="M7.002 12a1 1 0 1 1 2 0 1 1 0 0 1-2 0M7.1 5.995a.905.905 0 1 1 1.8 0l-.35 3.507a.552.552 0 0 1-1.1 0z"/>
-            </svg>
-
-            <span>Challenge</span>
-        `;
+        challengeTitle.textContent = "Challenge";
         
         
         const challengeDetails = document.createElement("p");
@@ -417,18 +432,7 @@ function renderProjectChalSol() {
         solutionCard.classList.add("sol-card");
         
         const solutionTitle = document.createElement("h3");
-        solutionTitle.innerHTML = `
-            <svg xmlns="http://www.w3.org/2000/svg"
-                width="14"
-                height="14"
-                fill="currentColor"
-                class="bi bi-check-circle-fill"
-                viewBox="0 0 16 16"
-                aria-hidden="true">
-                <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0m-3.97-3.03a.75.75 0 0 0-1.08.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-.01-1.05z"/>
-            </svg>
-            <span>Solution</span>
-        `;
+        solutionTitle.textContent = "Solution";
 
         const solutionDetails = document.createElement("p");
         solutionDetails.textContent = challenge.solution;
@@ -529,7 +533,7 @@ function renderFutureImprovements() {
         Project Year
 ----------------------------------------------*/
 function renderProjectFooterDetails() {
-    footerTitleLink.textContent = currentProject.title;
+    footerTitle.textContent = currentProject.title;
     footerProjectDescription.textContent = currentProject.shortDescription;
     projectYear.textContent = currentProject.year;
 }
