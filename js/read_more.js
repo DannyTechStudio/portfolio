@@ -1,36 +1,42 @@
 //-------------- Initialize Descriptions Collapsed Functionality
 function initializeReadMore() {
-    
-    document.querySelectorAll(".project-description-wrapper").forEach((wrapper) => {
-        
-        const descriptionChild = wrapper.querySelector(".project-descriptions");
-        const buttonChild = wrapper.querySelector(".read-more-btn");
 
-        if (!descriptionChild || !buttonChild) return;
+    document.querySelectorAll(".project-description-wrapper").forEach((wrapper) => {
+
+        const description = wrapper.querySelector(".project-descriptions");
+        const button = wrapper.querySelector(".read-more-btn");
+
+        if (!description || !button) return;
 
         // Set the initial collapsed state
-        descriptionChild.classList.add("collapsed");
+        description.classList.add("collapsed");
+        button.setAttribute("aria-expanded", "false");
 
-        buttonChild.addEventListener("click", () => {
-            const isExpanded = buttonChild.getAttribute("aria-expanded") === "true";
+        button.addEventListener("click", () => {
+            const expanding = button.getAttribute("aria-expanded") !== "true";
 
-            if (isExpanded) {
-                descriptionChild.style.maxHeight = `${descriptionChild.scrollHeight}px`;
+            // Current height, then stop any running animation
+            const start = description.offsetHeight;
+            description.getAnimations().forEach((a) => a.cancel());
 
-                requestAnimationFrame(() => {
-                    descriptionChild.classList.add("collapsed");
-                    descriptionChild.style.maxHeight = "";
-                });
+            // Measure the target height
+            description.classList.toggle("collapsed", !expanding);
+            const end = description.offsetHeight;
 
-                buttonChild.textContent = "Read more";
-                buttonChild.setAttribute("aria-expanded", "false");
-            } else {
-                descriptionChild.classList.remove("collapsed");
-                descriptionChild.style.maxHeight = `${descriptionChild.scrollHeight}px`;
+            // Show the full text while animating
+            description.classList.remove("collapsed");
+            const animation = description.animate(
+                [{ height: `${start}px` }, { height: `${end}px` }],
+                { duration: 300, easing: "ease" }
+            );
 
-                buttonChild.textContent = "Read more";
-                buttonChild.setAttribute("aria-expanded", "true");
-            }
+            // Re-apply the ellipsis once collapsing finishes
+            animation.onfinish = () => {
+                description.classList.toggle("collapsed", !expanding);
+            };
+
+            button.textContent = expanding ? "Read less" : "Read more";
+            button.setAttribute("aria-expanded", String(expanding));
         });
     });
 }
@@ -42,3 +48,4 @@ document.addEventListener("DOMContentLoaded", () => {
     // Initialize Description Collapsed
     initializeReadMore();
 });
+
