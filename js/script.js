@@ -37,7 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
         
         "I Design, Build, & Optimize <span class='accent'>Backend Solutions</span> for Modern Digital Products.",
         
-        "I Create <span class='accent'>Secure APIs</span> & <span class='accent'>Database Solutions</span> That Businesses Can Rely On.",
+        "I Create <span class='accent'>Secure APIs</span> & <span class='accent'>Database Solutions</span> That Modern Businesses Can Rely On.",
         
         "I Help Businesses <span class='accent'>Build Faster, Scale Smarter</span>, and Grow with Technology.",
         
