@@ -69,6 +69,27 @@ document.addEventListener("DOMContentLoaded", () => {
     }
 
     setInterval(changeHeadline, displayTime + fadeTime);
+
+
+    /*------------------------------------------------------
+        AUTO-FILL FORM SUBJECT
+    ------------------------------------------------------*/
+    const discussServiceLinks = document.querySelectorAll(".discuss-service-link");
+
+    const formSubjectSelect = document.getElementById("subject-input");
+
+    discussServiceLinks.forEach(link => {
+
+        link.addEventListener("click", () => {
+
+            const selectedService = link.dataset.service;
+
+            formSubjectSelect.value = selectedService;
+
+        });
+
+    });
+
     
 });
 
