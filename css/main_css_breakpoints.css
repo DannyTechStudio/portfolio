@@ -472,10 +472,6 @@
     Tablets & Small Laptops
 -----------------------------*/
 @media (min-width: 769px) and (max-width: 1024px) {
-    p,
-    a {
-        font-size: 1.125rem;
-    }
 
     body,
     header,
@@ -485,286 +481,89 @@
         align-items: stretch;
     }
 
-    header {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    section {
+    section { 
         width: 100%;
-        padding: 65px 20px;
+        min-height: 100vh;
+        padding: 8rem 32px;
     }
 
-    .section-content-wrapper {
-        border: 1px solid;
-    }
-    
-    nav {
-        width: 100%;
-        height: 80px;
-        padding: 0 1rem;
-        gap: 2rem;
+    .section-content-wrapper { 
+        width: 100%; 
     }
 
-    .nav-links-wrapper {
-        width: 68%;
-        width: 75%;
-        gap: 1rem;
-    }
-
-    .logo-text {
-        font-size: 1.4rem;
-    }
-
-    nav ul {
-        width: 60%;
-    }
-    
-    nav ul li {
-        padding: 0;
-    }
-
-    nav ul li a {
-        font-size: .95rem;
-    }
-
-    .section-content-wrapper-hero {
-        width: 100%;
-        min-height: calc(100vh - 70px);
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 2rem;
-        padding: 90px 2rem 3rem;
-    }
-    
-    .section-content-wrapper-hero .hero-content {
-        width: 58%;
-    }
-
-    .hero-text-container {
-        width: 100%;
-        align-items: flex-start;
-    }
-
-    .hero-headline {
-        width: 100%;
-        font-size: 3rem;
-        line-height: 1.2;
-    }
-
-    .sub-text {
-        width: 100%;
-        font-size: 1.05rem;
-        line-height: 1.5;
-    }
-
-    .main-picture {
-        width: 38%;
-        max-width: 380px;
-        height: auto;
-    }
-
-    .cta-link-container {
-        width: 100%;
-        align-items: center;
-        justify-content: flex-start;
-        gap: 1rem;
-        flex-wrap: wrap;
-    }
-
-    .resume-link,
-    .service-link,
-    .project-link,
-    .whatsapp-link {
-        width: max-content;
-    }
-
-    .about-wrapper {
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 2rem;
-    }
-
-    .text-wrapper {
-        width: 100%;
-        align-items: center;
-        padding: 0 10px;
-    }
-    
-    .text-wrapper .about-headline {
-        width: 60%;
-        text-align: center;
-    }
-
-    .text-wrapper p {
-        font-size: 1.125rem;
-    }
-
-    .about-aside {
-        width: 100%;
-        gap: 1rem;
-        padding: 10px 0;
-    }
-
-    .availability-stack {
-        width: 100%;
-        padding: 0 10px;
-    }
-
-    .metric-cards-wrapper {
-        grid-template-columns: repeat(4, 1fr);
-        gap: 1rem;
-    }
-
-    .metric-cards {
-        padding: 5px 10px;
-        padding: 1rem;
-        gap: 0;
-    }
-
-    .metric-cards h3 {
-        font-size: 2.5rem;
-    }
-
-    .metric-cards svg {
-        display: none;
-    }
-
-    .about-cta-wrapper {
-        width: 100%;
-        justify-content: flex-start;
-        gap: 1rem;
-        padding: 0 10px;
-    }
-
-    .about-cta-wrapper a {
-        width: max-content;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-    }
-
-    #services .section-title {
-        margin: 20px;
-    }
-
-    .service-headline-wrapper,
-    .section-headline-wrapper {
-        width: 100%;
-        padding: 0 10px;
-        gap: 1rem;
-    }
-
-    .service-headline-wrapper {
-        gap: 1rem;
-        margin-bottom: 1rem;
-    }
-
-    .service-headline-wrapper h2,
-    .service-headline-wrapper p,
+    .section-headline-wrapper,
     .section-headline-wrapper h2,
     .section-headline-wrapper p {
         width: 80%;
-        text-align: center;
     }
 
-    .service-headline-wrapper p,
-    .section-headline-wrapper p {
-        font-size: 1.125rem;
+    /* NAV: keep links on one line */
+    nav {
+        height: 120px;
+        padding: 24px;
+    }
+    
+    nav ul { gap: 1rem; }
+    
+    nav ul li {
+        white-space: nowrap; 
+        font-size: 0.85rem; 
     }
 
-    .service-headline-wrapper a {
-        width: 30%;
-        padding: 12px;
-        text-align: center;
+    .nav-contact-link { display: none; }
+
+    /* HERO */
+    .section-content-wrapper-hero { 
+        gap: 2rem; 
+        width: 100%;
+        min-height: 0;
     }
 
-    .service-content-wrapper {
-        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    .main-picture { 
+        max-width: 320px; 
+        height: auto; 
+    }
+
+    /* SERVICES + PROJECTS */
+    .service-content-wrapper,
+    .projects-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+        width: 100%;
     }
 
     .filter-tabs {
-        width: 100%;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        gap: 1rem;
-        border: none;
-        border-radius: 10px;
+        width: 50%;
     }
 
-    .filter-btn,
-    .project-filter-btn {
-        width: max-content;
-        text-align: center;
-        padding: 5px 10px;
-        border: 1px solid var(--border-color);
-        border-radius: 50px;
-    }
-
-    .skills-main-wrapper {
-        display: grid;
+    /* PROCESS: 3 steps, then 2 */
+    .timeline {
         grid-template-columns: repeat(3, 1fr);
-        width: 95%;
+        gap: 40px var(--gap);
     }
+    
+    .step:nth-child(3n)::after { display: none; }
+    
+    .step h3 { margin: 20px 0 8px; }
 
-    .skill-card {
-        width: 100%;
-    }
+    /* FAQs */
+    .accordion-wrapper details { width: 85%; }
 
-    .projects-container,
-    .certificate-container {
-        grid-template-columns: repeat(auto-fill, minmax(288px, 1fr));
-        width: 100%;
-    }
-
+    /* CONTACT: stacked */
     .contact-container {
-        flex-direction: row;
-        align-items: flex-start;
-        gap: 2rem;
-    }
-
-    .contact-headline-wrapper {
-        gap: 0.5rem;
-    }
-
-    .contact-headline-wrapper h2 {
-        line-height: 1.1;
-    }
-
-    .contact-wrapper {
-        width: 45%;
-        padding: 0 10px;
-    }
-
-    #contact-form {
-        width: 55%;
-        padding: 1.5rem;
-    }
-
-    .form-headline-wrapper,
-    .form-content {
+        flex-direction: column;
+        align-items: center;
         width: 100%;
-        padding: 0 5px;
+        gap: 3rem;
     }
+    
+    .contact-wrapper,
+    #contact-form { width: 80%; }
 
-    #contact-form .fieldset-wrapper {
-        width: 100%;
-    }
-
-    #contact-form fieldset {
-        width: 100%;
-        gap: 0.5rem;
-    }
-
-    footer {
-        padding: 20px 3rem;
-    }
-
+    /* FOOTER */
     .footer-main-wrapper {
         width: 100%;
+        padding: 0 20px;
     }
 
 }
