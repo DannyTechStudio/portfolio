@@ -2,9 +2,6 @@
     Mobile View
 -----------------------------*/
 @media (max-width: 480px) {
-    p, a {
-        font-size: 1rem;
-    }
 
     body,
     header,
@@ -16,7 +13,11 @@
     
     section {
         width: 100%;
-        padding: 65px 0;
+        padding: 50px 10px;
+    }
+
+    .section-content-wrapper {
+        width: 100%;
     }
 
     nav {
@@ -61,18 +62,16 @@
         cursor: pointer;
     }
 
-    #home {
+    .section-content-wrapper-hero {
         width: 100%;
         display: flex;
         flex-direction: column-reverse;
         justify-content: center;
         gap: 2rem;
-        margin: 20px 0;
     }
     
-    #home .hero-content {
+    .section-content-wrapper-hero .hero-content {
         width: 100%;
-        padding: 0 10px;
     }
     
     .hero-text-container {
@@ -82,17 +81,15 @@
 
     .hero-headline {
         width: 100%;
-        font-size: 2.3rem;
         line-height: 1.2;
     }
 
     .sub-text {
         width: 100%;
-        font-size: .95rem;
     }
 
     .main-picture {
-        width: 92%;
+        width: 100%;
         max-width: 380px;
         height: auto;
     }
@@ -104,77 +101,12 @@
         gap: .8rem;
     }
 
-    .resume-link,
-    .service-link,
-    .project-link,
-    .whatsapp-link {
+    .hero-cta-link {
         width: 100%;
         align-items: center;
         justify-content: center;
         text-align: center;
-    }
-
-    .about-wrapper {
-        flex-direction: column;
-    }
-
-    .text-wrapper {
-        width: 100%;
-        padding: 0 10px;
-    }
-
-    .text-wrapper h2 {
-        width: 100%;
-        line-height: 1;
-    }
-
-    .text-wrapper p {
         font-size: 1rem;
-    }
-
-    .about-aside {
-        width: 100%;
-        gap: 1rem;
-    }
-
-    .availability-stack {
-        width: 100%;
-        padding: 0 10px;
-    }
-
-    .metric-cards-wrapper {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.5rem;
-        padding: 0 10px;
-    }
-
-    .metric-cards {
-        padding: 5px 10px;
-        gap: 0;
-    }
-
-    .metric-cards h3 {
-        font-size: 1.8rem;
-    }
-
-    .metric-cards svg{
-        display: none;
-    }
-
-    .about-cta-wrapper {
-        width: 100%;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0.5rem;
-        padding: 0 10px;
-    }
-
-    .about-cta-wrapper a {
-        width: 100%;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
     }
 
     .service-headline-wrapper,
@@ -223,44 +155,98 @@
         border-radius: 50px;
     }
         
-    .skills-main-wrapper {
-        display: grid;
-        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
-        width: 95%;
-    }
-
-    .skill-card {
-        width: 100%;
-    }
-
-    .projects-container,
-    .certificate-container {
+    .projects-container {
         grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
         width: 95%;
     }
 
+    /* WORK PROCESS SECTION */
+    .timeline {
+        --circle: 52px;
+        gap: 32px;
+    }
+
+    .step {
+        display: grid;
+        grid-template-columns: var(--circle) 1fr;
+        column-gap: 18px;
+        row-gap: 6px;
+        align-items: start;
+        align-content: start;
+        text-align: left;
+    }
+
+    .circle {
+        grid-row: span 2;
+        margin: 0;
+    }
+
+    .icon {
+        font-size: 22px;
+    }
+
+    .number {
+        width: 22px;
+        height: 22px;
+        font-size: 11px;
+    }
+
+    .step h3 {
+        margin: 4px 0 0;
+    }
+
+    .step p {
+        text-align: left;
+    }
+
+    .step:not(:last-child)::after {
+        top: var(--circle);
+        bottom: calc(-1 * var(--gap));
+        left: calc(var(--circle) / 2 - 1px);
+        width: 2px;
+        height: auto;
+    }
+
+    /* FAQs SECTION */
+    .accordion-wrapper details {
+        width: 100%;
+        padding: 10px;
+    }
+
+    .faq-cta-wrapper {
+        width: 100%;
+        gap: 1rem;
+    }
+
+    .faq-cta-wrapper h2 {
+        line-height: 1;
+    }
+
+
+    /* CONTACT SECTION */
     .contact-container {
         flex-direction: column;
         align-items: center;
         width: 100%;
+        gap: 5rem;
     }
 
     .contact-headline-wrapper {
         gap: 0.5rem;
     }
 
-    .contact-headline-wrapper h2 {
-        line-height: 1.1;
+    .contact-headline-wrapper p {
+        width: 100%;
     }
-    
+
     .contact-wrapper {
         width: 100%;
         padding: 0 10px;
     }
     
     #contact-form {
-        width: 95%;
-        padding: 0;
+        width: 100%;
+        padding: 20px 0;
     }
 
     #contact-form .fieldset-wrapper {
@@ -273,6 +259,8 @@
         gap: 0.5rem;
     }
     
+
+    /* FOOTER SECTION */
     .footer-main-wrapper {
         width: 100%;
     }
@@ -331,6 +319,10 @@
         width: 100%;
         padding: 65px 10px;
     }
+
+    .section-content-wrapper {
+        border: 1px solid;
+    }
     
     nav {
         position: fixed;
@@ -374,7 +366,7 @@
         cursor: pointer;
     }
 
-    #home {
+    .section-content-wrapper-hero {
         width: 100%;
         display: flex;
         flex-direction: column-reverse;
@@ -384,7 +376,7 @@
         margin: 50px 0;
     }
 
-    #home .hero-content {
+    .section-content-wrapper-hero .hero-content {
         width: 100%;
         padding: 0 20px;
     }
@@ -418,73 +410,10 @@
         gap: .8rem;
     }
 
-    .resume-link,
     .service-link,
     .project-link,
     .whatsapp-link {
         width: 100%;
-        align-items: center;
-        justify-content: center;
-        text-align: center;
-    }
-
-    .about-wrapper {
-        flex-direction: column;
-    }
-
-    .text-wrapper {
-        width: 100%;
-        padding: 0 10px;
-    }
-
-    .text-wrapper h2 {
-        margin: 0;
-    }
-
-    .text-wrapper p {
-        font-size: 1.125rem;
-    }
-
-    .about-aside {
-        width: 100%;
-        gap: 1rem;
-        padding: 10px 0;
-    }
-
-    .availability-stack {
-        width: 100%;
-        padding: 0 10px;
-    }
-
-    .metric-cards-wrapper {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 0.5rem;
-        padding: 0 10px;
-    }
-
-    .metric-cards {
-        padding: 5px 10px;
-        gap: 0;
-    }
-
-    .metric-cards h3 {
-        font-size: 2rem;
-    }
-
-    .metric-cards svg {
-        display: none;
-    }
-
-    .about-cta-wrapper {
-        width: 100%;
-        align-items: stretch;
-        gap: 1rem;
-        padding: 0 10px;
-    }
-
-    .about-cta-wrapper a {
-        width: 35%;
         align-items: center;
         justify-content: center;
         text-align: center;
@@ -550,21 +479,49 @@
         border-radius: 50px;
     }
 
-    .skills-main-wrapper {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        width: 95%;
-    }
-
-    .skill-card {
-        width: 100%;
-    }
-
-    .projects-container,
-    .certificate-container {
+    .projects-container {
         grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
         width: 95%;
     }
+
+    /* WORK PROCESS SECTION */
+    .timeline {
+        --circle: 72px;
+        --gap: 40px;
+        grid-template-columns: 1fr;
+    }
+
+    .step {
+        display: grid;
+        grid-template-columns: var(--circle) 1fr;
+        column-gap: 20px;
+        align-content: flex-start;
+        text-align: left;
+    }
+
+    .circle {
+        grid-row: span 2;
+        margin: 0;
+    }
+
+    .number {
+        width: 26px;
+        height: 26px;
+        font-size: 12px;
+    }
+
+    .step h3 {
+        margin: 8px 0;
+    }
+
+    .step:not(:last-child)::after {
+        top: var(--circle);
+        bottom: calc(-1 * var(--gap));
+        left: calc(var(--circle) / 2 - 1px);
+        width: 2px;
+        height: auto;
+    }
+
 
     .contact-container {
         flex-direction: column;
@@ -660,6 +617,10 @@
         width: 100%;
         padding: 65px 20px;
     }
+
+    .section-content-wrapper {
+        border: 1px solid;
+    }
     
     nav {
         width: 100%;
@@ -690,7 +651,7 @@
         font-size: .95rem;
     }
 
-    #home {
+    .section-content-wrapper-hero {
         width: 100%;
         min-height: calc(100vh - 70px);
         display: flex;
@@ -700,7 +661,7 @@
         padding: 90px 2rem 3rem;
     }
     
-    #home .hero-content {
+    .section-content-wrapper-hero .hero-content {
         width: 58%;
     }
 
