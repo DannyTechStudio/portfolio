@@ -37,11 +37,11 @@
 </head>
  
 <body data-theme="light">
-    <div id="particles-js"></div> 
+    <div id="particles-js"></div>
 
     <header>
         <nav>
-            <a href="#home" class="home-link">
+            <a href="#overview" class="home-link">
                 <div class="header-wrapper">
                     <img src="assets/images/dannytechstudio_favicon.png" alt="DannyTechStudio logo">
 
@@ -53,12 +53,33 @@
             </a>
             
             <div class="nav-links-wrapper">
-
                 <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="pages/about.html#about-hero">About Me</a></li>
+                    
+                    <li><a href="#overview">Overview</a></li>
+                    
+                    <li>
+                        <details name="nav-dropdown">
+                            <summary>
+                                About
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down preview-icon">
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                            </summary>
+
+                            <div class="dropdown-menu">
+                                <a href="./pages/about.html#overview">Overview</a>
+                                <a href="./pages/about.html#skills">Technical Skills</a>
+                                <a href="./pages/about.html#education">Education & Learning</a>
+                                <a href="./pages/about.html#certifications">Certifications</a>
+                            </div>
+                        </details>
+                    </li>
+                    
                     <li><a href="#services">My Services</a></li>
+                    
                     <li><a href="#projects">My Projects</a></li>
+                    
                     <li><a href="#contact">Contact</a></li>
                 </ul>
                 
@@ -71,9 +92,7 @@
                     <a href="#contact" class="nav-contact-link">
                         Get in Touch
                         <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor" class="bi bi-arrow-right-short"
-                            viewBox="0 0 16 16">
-                            <path fill-rule="evenodd"
-                                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 
+                            viewBox="0 0 16 16"> <path fill-rule="evenodd" d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 
                                 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8" />
                         </svg>
                     </a>
@@ -1167,17 +1186,26 @@
 
                     <ul class="footer-links">
                         <p class="legal">NAVIGATION</p>
-                        <li><a href="#home">Home</a></li>
+                        <li><a href="#overview">Overview</a></li>
                         <li><a href="pages/about.html">About</a></li>
                         <li><a href="#services">Services</a></li>
                         <li><a href="#portfolio">Projects</a></li>
                         <li><a href="#contact">Contact</a></li>
+                    </ul>
+
+                    <ul class="footer-about">
+                        <p class="legal">ABOUT</p>
+                        <li><a href="./pages/about.html#overview">Overview</a></li>
+                        <li><a href="./pages/about.html#skills">Skills</a></li>
+                        <li><a href="./pages/about.html#education">Education</a></li>
+                        <li><a href="./pages/about.html#certifications">Certifications</a></li>
                     </ul>
                 
                     <ul class="footer-legal">
                         <p class="legal">LEGAL</p>
                         <li><a href="pages/terms_of_service.html" class="disabled-link" aria-disabled="true">Terms of Service</a></li>
                         <li><a href="pages/privacy_policy.html" class="disabled-link" aria-disabled="true">Privacy Policy</a></li>
+                        <li><a href="pages/privacy_policy.html" class="disabled-link" aria-disabled="true">Disclaimer</a></li>
                     </ul>
                 </div>
             </div>
