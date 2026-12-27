@@ -300,7 +300,14 @@ nav ul {
 }
 
 nav ul li {
+    display: flex;
+    align-items: center;
     list-style: none;
+}
+
+/* Dropdown container */
+nav ul li.nav-dropdown {
+    position: relative;
 }
 
 nav ul li a {
@@ -313,9 +320,91 @@ nav ul li a {
     padding: 8px;
 }
 
+nav ul li details {
+    position: relative;
+    width: max-content;
+    border: none;
+    background-color: transparent;
+}
+
+nav ul li details summary {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.3rem;
+    padding: 8px;
+    color: var(--nav-links-color);
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    cursor: pointer;
+    list-style: none;
+    transition: color 0.3s ease;
+}
+
 nav ul li a:hover,
 nav ul li a.active {
     color: var(--custom-cyan);
+}
+
+/* Remove default browser marker */
+nav ul li details summary::-webkit-details-marker {
+    display: none;
+}
+
+nav ul li details summary::marker {
+    content: "";
+}
+
+/* Chevron animation */
+nav ul li details summary svg {
+    transition: transform 0.3s ease;
+}
+
+nav ul li details[open] summary svg {
+    transform: rotate(180deg);
+}
+
+/* Dropdown menu */
+nav ul li details .dropdown-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 0;
+    display: flex;
+    flex-direction: column;
+    min-width: 210px;
+    padding: 8px;
+    background-color: var(--body-bg-color);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+    z-index: 1000;
+}
+
+/* Dropdown links */
+nav ul li details .dropdown-menu a {
+    display: block;
+    padding: 11px 12px;
+    color: var(--nav-links-color);
+    font-size: 1rem;
+    font-weight: 500;
+    text-transform: none;
+    white-space: nowrap;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Hover and focus states */
+nav ul li details summary:hover,
+nav ul li details[open] summary,
+nav ul li details .dropdown-menu a:hover,
+nav ul li details .dropdown-menu a:focus-visible {
+    color: var(--custom-cyan);
+}
+
+nav ul li details .dropdown-menu a:hover,
+nav ul li details .dropdown-menu a:focus-visible {
+    background-color: var(--faint-bg);
 }
 
 nav ul li a.active {
@@ -1466,13 +1555,6 @@ footer {
     color: var(--nav-links-color);
 }
 
-.footer-nav-links-wrapper {
-    width: 45%;
-    display: flex;
-    align-items: flex-start;
-    justify-content: space-between;
-}
-
 .footer-logo-wrapper {
     display: flex;
     align-items: center;
@@ -1484,32 +1566,38 @@ footer {
     height: 2.5rem;
 }
 
+.footer-nav-links-wrapper {
+    width: 50%;
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
 .footer-links,
+.footer-about,
 .footer-legal {
-    width: 45%;
     height: 100%;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
-    gap: 0.8rem;
-}
-
-.footer-links {
     justify-content: space-between;
+    gap: 0.5rem;
 }
 
 .legal {
     font-size: 1rem;
     font-weight: 700;
-    color: var(--blue-deep);
+    color: var(--text-color);
 }
 
 .footer-links li,
+.footer-about li,
 .footer-legal li {
     list-style: none;
 }
 
 .footer-links li a,
+.footer-about li a,
 .footer-legal li a {
     font-size: 16px;
     text-decoration: none;
@@ -1517,6 +1605,7 @@ footer {
 }
 
 .footer-links li a:hover,
+.footer-about li a:hover,
 .footer-legal li a:hover {
     color: var(--custom-cyan);
 }
