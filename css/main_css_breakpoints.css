@@ -279,10 +279,16 @@
     }
 
     .footer-nav-links-wrapper {
-        justify-content: center;
+        justify-content: space-between;
         width: 100%;
+        padding: 0 10px;
     }
-    
+
+    .footer-nav-links-wrapper ul p,
+    .footer-nav-links-wrapper ul li a {
+        font-size: 0.85rem;
+    }
+
     .footer-bottom-content {
         flex-direction: column;
         gap: 0.5rem;
@@ -462,7 +468,11 @@
     /* FOOTER */
     .footer-main-wrapper {
         width: 100%;
-        border: 1px solid;
+    }
+
+    .footer-nav-links-wrapper {
+        justify-content: space-between;
+        padding: 0 10px;
     }
 
 }
