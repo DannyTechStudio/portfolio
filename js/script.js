@@ -56,9 +56,11 @@ document.addEventListener("DOMContentLoaded", () => {
     const fadeTime = 2000;
 
     function changeHeadline() {
+        
         heroHeadline.classList.add("fade-out");
 
         setTimeout(() => {
+            
             currentIndex = (currentIndex + 1) % heroHeadlineTexts.length;
 
             heroHeadline.innerHTML = heroHeadlineTexts[currentIndex];
@@ -72,7 +74,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
 
     /*------------------------------------------------------
-        AUTO-FILL FORM SUBJECT
+        AUTO-FILL FORM SUBJECT FIELD
     ------------------------------------------------------*/
     const discussServiceLinks = document.querySelectorAll(".discuss-service-link");
 
