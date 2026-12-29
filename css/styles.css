@@ -6,7 +6,7 @@
     --theme-svg-color: #F7F8FA;
     --custom-black: #090909;
     --body-bg-color: #040112;
-    --faint-bg: rgba(231, 243, 249, 0.897);
+    --faint-bg: rgba(231, 243, 249, 0.044);
     --text-color: #c6c6c7;
     --blue-deep: rgb(11, 11, 85);
     --custom-cyan: #00D8F5;
@@ -34,7 +34,7 @@
     --project-details-container-bg-color: rgba(255, 252, 252, 0.952);
     --footer-bg-color: rgb(7, 11, 23);
     --footer-link-color: rgb(0, 51, 115);
-    --box-shadow-color: rgba(202, 200, 200, 0.421);
+    --box-shadow-color: rgba(202, 200, 200, 0.134);
 }
 
 [data-theme='light'] {
@@ -42,7 +42,7 @@
     --theme-svg-color: #1a1a1a;
     --custom-black: #111318;
     --body-bg-color: #F7F8FA;
-    --faint-bg: rgba(232, 242, 249, 0.711);
+    --faint-bg: rgba(232, 242, 249, 0.43);
     --text-color: #252832;
     --blue-deep: rgb(7, 7, 43);
     --custom-cyan: #00AFC7;
@@ -71,7 +71,7 @@
     --footer-bg-color: #ecf2f3;
     --footer-bg-color: #ced8ec40;
     --footer-link-color: rgb(0, 51, 115);
-    --box-shadow-color: rgba(180, 178, 178, 0.96);
+    --box-shadow-color: rgba(180, 178, 178, 0.414);
 }
 
 
@@ -81,6 +81,11 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
 }
 
 body {
@@ -244,16 +249,16 @@ header {
 
 .nav-contact-link {
     width: max-content;
-    padding: 8px 12px;
+    padding: 10px 12px;
     text-decoration: none;
     font-weight: 600;
     font-size: 0.85rem;
     text-transform: uppercase;
-    border-radius: 50px;
+    border-radius: 10px;
     color: var(--cta-text-color);
     display: flex;
     align-items: center;
-    gap: 0;
+    gap: 0.3rem;
     background-color: var(--custom-orange);
 }
 
@@ -272,7 +277,7 @@ header {
 
 nav {
     width: 100%;
-    height: 80px;
+    height: 100px;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -451,11 +456,11 @@ section {
     gap: 1rem;
 }
 
-main section:nth-child(even) {
+main section:nth-child(odd) {
     background-color: var(--faint-bg);
 }
 
-main section:nth-child(odd) {
+main section:nth-child(even) {
     background-color: var(--body-bg-color);
 }
 
@@ -546,11 +551,11 @@ main section:nth-child(odd) {
     align-items: center;
     gap: 0.5rem;
     text-align: center;
-    padding: 8px 20px;
+    padding: 10px 20px;
     font-weight: 600;
     border: 1px solid var(--border-color);
-    border-radius: 50px;
-    transition: all 0.3s ease;
+    border-radius: 10px;
+    transition: transform 0.45s ease, color 0.45s ease;
 }
 
 .hero-cta-link.minor {
@@ -558,18 +563,18 @@ main section:nth-child(odd) {
 }
 
 .hero-cta-link.minor:hover {
-    color: var(--cta-text-color);
-    background-color: var(--custom-orange-hover);
+    transform: translateY(-2px);
+    background-color: var(--faint-bg);
 }
 
 .hero-cta-link.major {
     color: var(--cta-text-color);
-    background-color: #05d150;
+    background-color: #02a820;
 }
 
 .hero-cta-link.major:hover {
-    color: var(--cta-text-color);
-    background-color: #00a73e;
+    transform: translateY(-2px);
+    background-color: #02bd24;
 }
 
 .main-picture {
@@ -610,13 +615,13 @@ main section:nth-child(odd) {
     padding: 12px;
     border: 1px solid var(--border-color);
     border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 255, 255, 0.111);
     transition: transform 0.2s;
+    background-color: var(--body-bg-color);
 }
 
 .service-card:hover {
-    border: 1px solid var(--border-color-2);
     transform: translateY(-2px);
+    box-shadow: 0 0 15px var(--box-shadow-color);
 }
 
 .service-card svg,
@@ -633,7 +638,7 @@ main section:nth-child(odd) {
 }
 
 .service-card p {
-    font-size: 0.9rem;
+    font-size: 0.95rem;
     color: var(--nav-links-color);
 }
 
@@ -643,8 +648,9 @@ main section:nth-child(odd) {
     height: 2.55rem;
     padding: 0.65rem;
     color: var(--text-color);
-    border: 1px solid var(--faded-border-color);
+    border: 1px solid var(--border-color);
     border-radius: 10px;
+    background: var(--faint-bg);
     background-color: var(--faint-bg);
 }
 
@@ -656,6 +662,10 @@ main section:nth-child(odd) {
 .service-details-wrapper h4,
 .service-details-wrapper ul li {
     color: var(--text-color);
+}
+
+.service-details-wrapper ul li {
+    padding: 0.2rem;
 }
 
 .service-card-cta-links-wrapper {
@@ -715,7 +725,7 @@ main section:nth-child(odd) {
     PROJECT SECTION
 ----------------------------------------------------------*/
 .section-headline-wrapper {
-    width: 60%;
+    width: 75%;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -779,15 +789,15 @@ main section:nth-child(odd) {
 .project-card {
     display: flex;
     flex-direction: column;
-    border: 1px solid var(--faded-border-color);
+    border: 1px solid var(--border-color);
     border-radius: 15px;
+    background: var(--body-bg-color);
     transition: transform 0.25s ease, box-shadow 0.25s ease;
 }
 
 .project-card:hover {
-    border: 1px solid var(--border-color-2);
     transform: translateY(-2px);
-    box-shadow: 0 2px 8px var(--box-shadow-color);
+    box-shadow: 0 2px 18px var(--box-shadow-color);
 }
 
 .project-img-wrapper {
@@ -833,7 +843,7 @@ main section:nth-child(odd) {
     transition: transform 0.45s ease;
 }
 
-.project-card .project-img-wrapper img {
+.project-card:hover .project-img-wrapper img {
     transform: scale(1.01);
 }
 
@@ -849,9 +859,9 @@ main section:nth-child(odd) {
 
 .project-details-wrapper h3 {
     color: var(--text-color);
-    font-size: 1.05rem;
-        line-height: 1.35;
-        font-weight: 700;
+    font-size: 1.2rem;
+    line-height: 1.35;
+    font-weight: 700;
 }
 
 .stack-wrapper {
@@ -861,16 +871,13 @@ main section:nth-child(odd) {
 }
 
 .stack-wrapper span {
-    padding: 2px 5px;
-    font-size: 0.875rem;
+    padding: 2px 10px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
     color: var(--text-color);
-    background-color: rgba(225, 220, 220, 0.174);
-    border: 1px solid var(--h2-bg-color);
-    border-radius: 50px;
-}
-
-.stack-wrapper span:hover {
-    background-color: var(--h2-bg-color);
+    background: var(--faint-bg);
 }
 
 .project-card .project-description-wrapper {
@@ -882,6 +889,7 @@ main section:nth-child(odd) {
     color: var(--nav-links-color);
     overflow: hidden;
     opacity: 1;
+    font-size: 0.95rem;
 }
 
 /* Collapsed descriptions */
@@ -924,24 +932,44 @@ main section:nth-child(odd) {
     justify-content: flex-start;
     gap: 1rem;
     width: 100%;
-    padding-top: 8px;
+    padding-top: 10px;
+    padding-top: 1rem;
     border-top: 1px solid var(--faded-border-color);
 }
 
-.project-link-wrapper a {
+.project-link-wrapper .project-link {
     display: flex;
     align-items: center;
     justify-content: space-between;
     gap: 0.4rem;
     width: max-content;
-    color: var(--custom-orange);
+    padding: 8px 20px;
     transition: all 0.3s ease-in-out;
-    font-size: 0.9rem;
+    font-size: 0.95rem;
+    border-radius: 10px;
     text-decoration: none;
 }
 
-.project-link-wrapper a:hover {
+.project-link-wrapper .project-link>svg {
+    color: inherit;
+}
+
+.project-link.primary {
+    background: var(--custom-orange);
+    color: var(--cta-text-color);
+}
+
+.project-link.primary:hover {
     color: var(--custom-orange-hover);
+}
+
+.project-link.sec {
+    color: var(--text-color);
+    border: 1px solid var(--border-color);
+}
+
+.project-link.sec:hover {
+    background: var(--faint-bg);
 }
 
 
@@ -949,7 +977,7 @@ main section:nth-child(odd) {
     HOW I WORK SECTION
 ------------------------------------------*/
 .timeline {
-    --circle: 60px;
+    --circle: 50px;
     --gap: 20px;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
@@ -996,8 +1024,8 @@ main section:nth-child(odd) {
     position: absolute;
     top: -8px;
     right: -8px;
-    width: 25px;
-    height: 25px;
+    width: 22px;
+    height: 22px;
     font-size: 12px;
     font-weight: 600;
     display: grid;
@@ -1011,11 +1039,13 @@ main section:nth-child(odd) {
 .step h3 {
     color: var(--text-color);
     margin: 32px 0 12px;
+    font-size: 1.2rem;
 }
 
 .step p {
     width: 100%;
     margin: 0;
+    font-size: 0.95rem;
     text-align: center;
     line-height: 1.6;
     color: var(--nav-links-color);
@@ -1167,6 +1197,15 @@ main section:nth-child(odd) {
     display: flex;
     align-items: center;
     justify-content: center;
+    gap: 0.5rem;
+    padding: 12px 20px;
+    border-radius: 10px;
+    color: var(--cta-text-color);
+    background: #02a820;
+}
+
+.faq-cta-wrapper a:hover {
+    background: #02bd24;
 }
 
 
