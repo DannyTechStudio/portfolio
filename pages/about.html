@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    
+    <meta charset="UTF-8">
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Daniel Offei | Backend Developer Building Secure & Scalable APIs</title>
+    
+    <meta name="description"
+        content="Backend developer in Accra building secure, scalable APIs with Python, Django and Django REST Framework. See my projects and get in touch.">
+    
+    <!-- Open Graph (link previews on WhatsApp, LinkedIn, Facebook, etc.) -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://dannytechstudio.com/">
+    <meta property="og:site_name" content="DannyTechStudio">
+    <meta property="og:title" content="Daniel Offei | Backend Developer Building Secure & Scalable APIs">
+    <meta property="og:description"
+        content="Backend developer building secure, scalable APIs with Python and Django. View my projects and let's work together.">
+    <meta property="og:image" content="https://dannytechstudio.com/images/og-cover.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="DannyTechStudio portfolio preview">
+    
+    <!-- X/Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    
+    <!-- <link rel="stylesheet" href="../css/styles.css"> -->
+    
+    <link rel="stylesheet" href="../css/about.css">
+
+    <link rel="stylesheet" href="../css/main_css_breakpoints.css">
+    
+    <link rel="shortcut icon" href="../assets/images/dannytechstudio_favicon.png" type="image/x-icon">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,
+        wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet"> -->
+</head>
+
+<body data-theme="light">
+    <div id="particles-js"></div>
+
+    <header>
+        <nav>
+            <a href="../index.html#home" class="home-link">
+                <div class="header-wrapper">
+                    <img src="../assets/images/dannytechstudio_favicon.png" alt="DannyTechStudio logo">
+        
+                    <h1 class="logo-text">
+                        <span class="title-part-one">DannyTech</span>
+                        <span class="title-part-two">Studio</span>
+                    </h1>
+                </div>
+            </a>
+        
+            <div class="nav-links-wrapper">
+        
+                <ul>
+                    <li><a href="../index.html#overview">Overview</a></li>
+                    
+                    <li>
+                        <details name="nav-dropdown">
+                            <summary>
+                                About
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                    class="lucide lucide-chevron-down preview-icon">
+                                    <path d="m6 9 6 6 6-6" />
+                                </svg>
+                            </summary>
+                    
+                            <div class="dropdown-menu">
+                                <a href="#overview">Overview</a>
+                                <a href="#skills">Technical Skills</a>
+                                <a href="#education">Education & Learning</a>
+                                <a href="#certifications">Certifications</a>
+                            </div>
+                        </details>
+                    </li>
+                    
+                    <li><a href="../index.html#services">Services</a></li>
+                    
+                    <li><a href="../index.html#projects">Projects</a></li>
+                    
+                    <li><a href="../index.html#contact">Contact</a></li>
+                </ul>
+        
+                <div class="nav-util-wrapper">
+        
+                    <button id="theme-toggle-btn" title="Switch Theme"></button>
+        
+                    <button class="hamburger-icon" aria-label="Toggle navigation">&#9776;</button>
+        
+                    <a href="../index.html#contact" class="nav-contact-link">
+                        Get in Touch
+                        <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" fill="currentColor"
+                            class="bi bi-arrow-right-short" viewBox="0 0 16 16">
+                            <path fill-rule="evenodd"
+                                d="M4 8a.5.5 0 0 1 .5-.5h5.793L8.146 5.354a.5.5 0 1 1 .708-.708l3 3a.5.5 0 0 1 0 .708l-3 3a.5.5 0 0 1-.708-.708L10.293 8.5H4.5A.5.5 0 0 1 4 8" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </nav>
+
+        <section id="overview">
+            <div class="hero-section-wrapper">
+                
+                <div class="hero-content-wrapper">
+                    <div class="text-wrapper reveal d1">
+                        <span class="badge">● About Me</span>
+
+                        <h1 class="hero-headline">
+                            Hi, I'm <span class="accent">Daniel Offei</span>, a Backend Web Developer.
+                        </h1>
+
+                        <h3 class="supporting-headline">
+                            Specializing in Python, Django, Django REST Framework, RESTful APIs, and
+                            MySQL to power secure, reliable and scalable web systems.
+                        </h3>
+            
+                        <p class="bio">
+                            My software engineering journey began with curiosity about how web applications work behind the scenes. Building on my
+                            frontend foundation, I developed a focus on backend architecture, database design, API security, and maintainable
+                            server-side logic. I approach challenges with structured problem-solving and continuous learning, building secure,
+                            reliable, well-documented, and scalable systems.
+                        </p>
+                    </div>
+            
+                    <div class="hero-grid reveal d2">
+                        <div class="grid-card">
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="8" height="8" fill="#04cc04" class="bi bi-circle-fill"
+                                    viewBox="0 0 16 16">
+                                    <circle cx="8" cy="8" r="8"/>
+                                </svg>
+                                Status
+                            </span>
+                            <p>Open to Work</p>
+                        </div>
+                        
+                        <div class="grid-card">
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor"
+                                    class="bi bi-geo-alt" viewBox="0 0 16 16">
+                                    <path
+                                        d="M12.166 8.94c-.524 1.062-1.234 2.12-1.96 3.07A32 32 0 0 1 8 14.58a32 32 0 0 1-2.206-2.57c-.726-.95-1.436-2.008-1.96-3.07C3.304 7.867 3 6.862 3 6a5 5 0 0 1 10 0c0 .862-.305 1.867-.834 2.94M8 16s6-5.686 6-10A6 6 0 0 0 2 6c0 4.314 6 10 6 10" />
+                                    <path d="M8 8a2 2 0 1 1 0-4 2 2 0 0 1 0 4m0 1a3 3 0 1 0 0-6 3 3 0 0 0 0 6" />
+                                </svg>
+                                Location
+                            </span>
+                            <p>Accra, Ghana</p>
+                        </div>
+            
+                        <div class="grid-card">
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-folder-check preview-icon">
+                                    <path
+                                        d="M20 20a2 2 0 0 0 2-2V8a2 2 0 0 0-2-2h-7.9a2 2 0 0 1-1.69-.9L9.6 3.9A2 2 0 0 0 7.93 3H4a2 2 0 0 0-2 2v13a2 2 0 0 0 2 2Z" />
+                                    <path d="m9 13 2 2 4-4" />
+                                </svg>
+                                Completed
+                            </span>
+                            <p>+5 Projects</p>
+                        </div>
+
+                        <div class="grid-card">
+                            <span>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                    stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-clock-4 preview-icon">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 6v6l4 2" />
+                                </svg>
+                                Experience
+                            </span>
+                            <p>+2 Years</p>
+                        </div>
+                    </div>
+            
+                    <div class="tech-stack-wrapper reveal d3">
+                        <h4>CORE TECHNICAL STACK</h4>
+                        <div class="stack-wrapper">
+                            <div><img src="../assets/images/python.png" alt="Python logo">Python</div>
+                            <div><img src="../assets/images/django.webp" alt="Django logo">Django</div>
+                            <div><img src="../assets/images/django.webp" alt="Django logo">Django REST Framework</div>
+                            <div><img src="../assets/images/mysql.png" alt="MySQL logo">MySQL</div>
+                            <div><img src="../assets/images/html-5.png" alt="HTML5 logo">HTML5</div>
+                            <div><img src="../assets/images/css-3.png" alt="CSS3 logo">CSS3</div>
+                            <div><img src="../assets/images/js.png" alt="JavaScript logo">JavaScript</div>
+                            <div><img src="../assets/images/git.png" alt="Git logo">Git</div>
+                            <div><img src="../assets/images/github.png" alt="GitHub logo">GitHub</div>
+                        </div>
+                    </div>
+            
+                    <div class="about-cta-wrapper">
+                        <a href="../assets/documents/general-revised-resume" class="resume-link">
+                            View Resume
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" class="bi bi-file-earmark-text"
+                                viewBox="0 0 16 16">
+                                <path d="M5.5 7a.5.5 0 0 0 0 1h5a.5.5 0 0 0 0-1zM5 9.5a.5.5 0 0 1 .5-.5h5a.5.5 0 0 1 0 1h-5a.5.5 0 0 1-.5-.5m0 2a.5.5 0 0 1 .5-.5h2a.5.5 0 0 1 0 1h-2a.5.5 0 0 1-.5-.5" />
+                                <path d="M9.5 0H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V4.5zm0 1v2A1.5 1.5 0 0 0 11 4.5h2V14a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z" />
+                            </svg>
+                        </a>
+        
+                        <a href="#contact" class="contact-link">
+                            Let's Connect
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                class="lucide lucide-message-square-text preview-icon">
+                                <path d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+                                <path d="M7 11h10" />
+                                <path d="M7 15h6" />
+                                <path d="M7 7h8" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image-wrapper">
+                    <img src="../assets/images/danny_2.jpeg" alt="Daniel's image">
+                </div>
+            </div>
+        </section>
+    </header>
+
+    <main>
+        <section id="skills">
+            <div class="section-content-wrapper">
+                <div class="section-headline-wrapper reveal d1">
+                    <span class="badge">● My Expertise</span>
+                    
+                    <h2 class="section-headline">Technical & Professional Skills I Work With</h2>
+                    
+                    <p>
+                        Combining deep backend engineering knowledge, industry-best practices with structured problem-solving and 
+                        modern development tools to build dependable, production-ready solutions.
+                    </p>
+            
+                    <div class="filter-tabs" role="tablist">
+                        <button class="filter-btn active" data-filter="all">All Skills</button>
+                        <button class="filter-btn" data-filter="soft">Soft Skills</button>
+                        <button class="filter-btn" data-filter="frontend">Frontend</button>
+                        <button class="filter-btn" data-filter="backend">Backend</button>
+                        <button class="filter-btn" data-filter="tools">Design & Tools</button>
+                    </div>
+                </div>
+            
+                <div class="skills-main-wrapper">
+                    <div class="skill-card reveal d2" data-category="backend">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-server preview-icon">
+                            <rect width="20" height="8" x="2" y="2" rx="2" ry="2" />
+                            <rect width="20" height="8" x="2" y="14" rx="2" ry="2" />
+                            <line x1="6" x2="6.01" y1="6" y2="6" />
+                            <line x1="6" x2="6.01" y1="18" y2="18" />
+                        </svg>
+
+                        <h3>Backend Development</h3>
+
+                        <p>Architecting secure, scalable server-side applications, RESTful APIs, and relational databases.</p>
+                    
+                        <ul class="skill-list">
+                            <li>Python Programming</li>
+                            <li>Django Development</li>
+                            <li>API Security</li>
+                            <li>Django REST Framework</li>
+                            <li>RESTful API Development</li>
+                            <li>MYSQL Database Design</li>
+                            <li>Authentication & Authorization</li>
+                            <li>Backend Architecture</li>
+                        </ul>
+                    </div>
+            
+                    <div class="skill-card reveal d2" data-category="frontend">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="lucide lucide-monitor-smartphone preview-icon">
+                            <path d="M10 14v4" />
+                            <path d="M18 5a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v7a2 2 0 0 0 2 2h7" />
+                            <path d="M7 18h4" />
+                            <rect x="15" y="9" width="7" height="12" rx="2" />
+                        </svg>
+
+                        <h3>Frontend Development</h3>
+
+                        <p>Building clean, responsive interfaces and integrating them seamlessly with backend APIs.</p>
+            
+                        <ul class="skill-list">
+                            <li>HTML5</li>
+                            <li>CSS3</li>
+                            <li>JavaScript</li>
+                            <li>Responsive Web Design</li>
+                            <li>DOM Manipulation</li>
+                            <li>API Integration</li>
+                        </ul>
+                    </div>
+            
+                    <div class="skill-card reveal d4" data-category="tools">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-wrench preview-icon">
+                            <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 
+                                6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z" />
+                        </svg>
+
+                        <h3>Design & Tooling</h3>
+
+                        <p>Utilizing industry-standard version control, API testing, and database management workflows.</p>
+            
+                        <ul class="skill-list">
+                            <li>Git</li>
+                            <li>GitHub</li>
+                            <li>VS Code</li>
+                            <li>Postman</li>
+                            <li>Figma</li>
+                            <li>Drawio</li>
+                        </ul>
+                    </div>
+
+                    <div class="skill-card reveal d4" data-category="soft">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-user-round-group preview-icon">
+                            <path d="M17 21a5 5 0 0 0-10 0" />
+                            <path d="M22 10.5a3.5 3.5 0 0 0-5.507-2.868" />
+                            <path d="M7.507 7.632A3.5 3.5 0 0 0 2 10.5" />
+                            <circle cx="12" cy="13" r="3" />
+                            <circle cx="18.5" cy="4.5" r="2.5" />
+                            <circle cx="5.5" cy="4.5" r="2.5" />
+                        </svg>
+
+                        <h3>Professional Foundation Skills</h3>
+
+                        <p>Collaborating effectively with teams, communicating clearly, and adapting to evolving requirements.</p>
+                    
+                        <ul class="skill-list">
+                            <li>Problem Solving</li>
+                            <li>Critical Thinking</li>
+                            <li>Communication</li>
+                            <li>Team Collaboration</li>
+                            <li>Adaptability</li>
+                            <li>Continuous Learning</li>
+                            <li>Time Management</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="education">
+            <div class="section-content-wrapper">
+                <div class="section-headline-wrapper reveal d1">
+                    <span class="badge">● Academic & Technical Foundations</span>
+
+                    <h2>Education & Learning</h2>
+
+                    <p>A look at my academic background, professional training, and continuous learning journey in software development.</p>
+
+                </div>
+
+                <div class="studies-card-wrapper reveal d2">
+                    <div class="studies-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-book"
+                            viewBox="0 0 16 16">
+                            <path d="M1 2.828c.885-.37 2.154-.769 3.388-.893 1.33-.134 2.458.063 3.112.752v9.746c-.935-.53-2.12-.603-3.213-.493-1.18.12-2.37.461-3.287.811zm7.5-.141c.654-.689 1.782-.886 3.112-.752 1.234.124 2.503.523 3.388.893v9.923c-.918-.35-2.107-.692-3.287-.81-1.094-.111-2.278-.039-3.213.492zM8 1.783C7.015.936 5.587.81 4.287.94c-1.514.153-3.042.672-3.994 1.105A.5.5 0 0 0 0 2.5v11a.5.5 0 0 0 .707.455c.882-.4 2.303-.881 3.68-1.02 1.409-.142 2.59.087 3.223.877a.5.5 0 0 0 .78 0c.633-.79 1.814-1.019 3.222-.877 1.378.139 2.8.62 3.681 1.02A.5.5 0 0 0 16 13.5v-11a.5.5 0 0 0-.293-.455c-.952-.433-2.48-.952-3.994-1.105C10.413.809 8.985.936 8 1.783" />
+                        </svg>
+                        
+                        <div class="card-text-wrap">
+                            <span>
+                                <h3>University of the People</h3>
+                                <small class="studies-status ongoing">Ongoing</small>
+                            </span>
+                            <p>Computer Science - Core Computing & Systems</p>
+                            <small>2026 - 2031</small>
+                        </div>
+                    </div>
+                    
+                    <div class="studies-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap preview-icon">
+                            <path
+                                d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                            <path d="M22 10v6" />
+                            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                        </svg>
+
+                        <div class="card-text-wrap">
+                            <span>
+                                <h3>IBM - Coursera</h3>
+                                <small class="studies-status completed">Completed</small>
+                            </span>
+                            <p>Introduction to HTML, CSS & JavaScript</p>
+                            <small>Oct 2026</small>
+                        </div>
+                    </div>
+
+                    <div class="studies-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap preview-icon">
+                            <path
+                                d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                            <path d="M22 10v6" />
+                            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                        </svg>
+
+                        <div class="card-text-wrap">
+                            <span>
+                                <h3>IBM - Coursera</h3>
+                                <small class="studies-status completed">Completed</small>
+                            </span>
+                            <p>Introduction to Software Engineering</p>
+                            <small>Sep 2026</small>
+                        </div>
+                    </div>
+
+                    <div class="studies-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap preview-icon">
+                            <path
+                                d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                            <path d="M22 10v6" />
+                            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                        </svg>
+
+                        <div class="card-text-wrap">
+                            <span>
+                                <h3>ALX Africa</h3>
+                                <small class="studies-status completed">Completed</small>
+                            </span>
+                            <p>Software Engineering - Backend Specialization</p>
+                            <small>May 2025 - Jan 2026</small>
+                        </div>
+                    </div>
+
+                    <div class="studies-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap preview-icon">
+                            <path
+                                d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                            <path d="M22 10v6" />
+                            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                        </svg>
+
+                        <div class="card-text-wrap">
+                            <span>
+                                <h3>freeCodeCamp</h3>
+                                <small class="studies-status completed">Completed</small>
+                            </span>
+                            <p>JavaScript Data structures & Algorithms</p>
+                            <small>Oct 2024 - Jan 2025</small>
+                        </div>
+                    </div>
+
+                    <div class="studies-card">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-graduation-cap preview-icon">
+                            <path
+                                d="M21.42 10.922a1 1 0 0 0-.019-1.838L12.83 5.18a2 2 0 0 0-1.66 0L2.6 9.08a1 1 0 0 0 0 1.832l8.57 3.908a2 2 0 0 0 1.66 0z" />
+                            <path d="M22 10v6" />
+                            <path d="M6 12.5V16a6 3 0 0 0 12 0v-3.5" />
+                        </svg>
+
+                        <div class="card-text-wrap">
+                            <span>
+                                <h3>freeCodeCamp</h3>
+                                <small class="studies-status completed">Completed</small>
+                            </span>
+                            <p>Responsive Web Design</p>
+                            <small>Oct 2024 - Jan 2025</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="certifications">
+            <div class="section-content-wrapper">
+                
+                <div class="section-headline-wrapper reveal d1">
+                    <span class="badge">● My Certifications</span>
+
+                    <h2 class="section-headline">Professional Certifications, Trainings & Learnings</h2>
+            
+                    <p>
+                        A collection of industry-recognized certifications that demonstrate my technical foundation,
+                        commitment to continuous learning, and dedication to delivering professional software solutions.
+                    </p>
+                </div>
+            
+                <div class="certificate-container reveal d1">
+                    <div class="certificate-card reveal d1">
+                        <div class="cert-img-wrapper">
+                            <img src="../assets/images/backend_web_dev_certi.png" alt="Alx backend certifcate">
+                        </div>
+                        <div class="cert-details-wrapper">
+                            <span>
+                                <small>ALX Africa</small>
+                                <small class="duration">5 months</small>
+                            </span>
+                            <h3>Backend Web Development</h3>
+                            <p>
+                                Intensive hands-on programme covering Python, Django, RESTful APIs, MySQL database design, 
+                                and system architecture.
+                            </p>
+                            <div class="card-footer">
+                                <small>Issued: Jan 2026</small>
+                                <a href="http://savanna.alxafrica.com/certificates/FY56Z9zXMN" target="_blank" rel="noopener noreferrer">
+                                    Verify
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                                        stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link preview-icon">
+                                        <path d="M15 3h6v6" />
+                                        <path d="M10 14 21 3" />
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <div class="certificate-card reveal d2">
+                        <div class="cert-img-wrapper">
+                            <img src="../assets/images/professional_foundations_cert.png"
+                                alt="Alx Professional Foundations Certificate">
+                        </div>
+                        <div class="cert-details-wrapper">
+                            <span>
+                                <small>ALX Africa</small>
+                                <small class="duration">3 months</small>
+                            </span>
+                            <h3>Professional Foundations</h3>
+                            <p>
+                                Developed leadership, communication, critical thinking, teamwork, and problem-solving 
+                                skills for professional and workplace readiness.
+                            </p>
+                            <div class="card-footer">
+                                <small>Issued: Aug 2025</small>
+                                <a href="https://savanna.alxafrica.com/certificates/RN7nGTJpyL" target="_blank" rel="noopener noreferrer">
+                                    Verify
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-external-link preview-icon">
+                                        <path d="M15 3h6v6" />
+                                        <path d="M10 14 21 3" />
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <div class="certificate-card reveal d3">
+                        <div class="cert-img-wrapper">
+                            <img src="../assets/images/IBM_SWE_essentials_cert.jpg"
+                                alt="IBM software engineering essentials certificate">
+                        </div>
+                        <div class="cert-details-wrapper">
+                            <span>
+                                <small>Coursera / IBM</small>
+                                <small class="duration">14 Hours</small>
+                            </span>
+                            <h3>IBM Software Engineering Essentials</h3>
+                            <p>
+                                Explored software engineering principles, SDLC, development methodologies, software 
+                                architecture, and collaborative development practices
+                            </p>
+                            <div class="card-footer">
+                                <small>Issued: Sep 2026</small>
+                                <a href="http://coursera.org/verify/TJ09COVQMD03" target="_blank" rel="noopener noreferrer">
+                                    Verify
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-external-link preview-icon">
+                                        <path d="M15 3h6v6" />
+                                        <path d="M10 14 21 3" />
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="certificate-card reveal d4">
+                        <div class="cert-img-wrapper">
+                            <img src="../assets/images/IBM-cert.png"
+                                alt="IBM intro to HTML, CSS & JavaScript certificate">
+                        </div>
+                        <div class="cert-details-wrapper">
+                            <span>
+                                <small>Coursera / IBM</small>
+                                <small class="duration">14 Hours</small>
+                            </span>
+                            <h3>Introduction to HTML, CSS & JavaScript</h3>
+                            <p>
+                                Learned frontend fundamentals, including HTML, CSS, JavaScript, DOM manipulation, 
+                                responsive layouts, and interactive web development.
+                            </p>
+                            <div class="card-footer">
+                                <small>Issued: Oct 2026</small>
+                                <a href="http://coursera.org/verify/513KMVNK4EOA" target="_blank" rel="noopener noreferrer">
+                                    Verify
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-external-link preview-icon">
+                                        <path d="M15 3h6v6" />
+                                        <path d="M10 14 21 3" />
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <div class="certificate-card reveal d4">
+                        <div class="cert-img-wrapper">
+                            <img src="../assets/images/javascript_cert.png" alt="freeCodeCamp JavaScript certificate">
+                        </div>
+                        <div class="cert-details-wrapper">
+                            <span>
+                                <small>freeCodeCamp</small>
+                                <small class="duration">300 Hours</small>
+                            </span>
+                            <h3>JavaScript Algorithms & Data structures</h3>
+                            <p>
+                                Strengthened JavaScript programming, algorithmic thinking, data structures, problem-solving, 
+                                and object-oriented and functional programming.
+                            </p>
+                            <div class="card-footer">
+                                <small>Issued: Jan 2025</small>
+                                <a href="http://freecodecamp.org/certification/dannytechstudio/javascript-algorithms-and-data-structures-v8" target="_blank" rel="noopener noreferrer">
+                                    Verify
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-external-link preview-icon">
+                                        <path d="M15 3h6v6" />
+                                        <path d="M10 14 21 3" />
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+            
+                    <div class="certificate-card reveal d4">
+                        <div class="cert-img-wrapper">
+                            <img src="../assets/images/web_design_cert.png" alt="freeCodeCamp Web design certificate">
+                        </div>
+                        <div class="cert-details-wrapper">
+                            <span>
+                                <small>freeCodeCamp</small>
+                                <small class="duration">300 Hours</small>
+                            </span>
+                            <h3>Responsive Web Design</h3>
+                            <p>
+                                Applied HTML, CSS, Flexbox, Grid, and accessibility principles to build responsive, 
+                                mobile-friendly web interfaces.
+                            </p>
+                            <div class="card-footer">
+                                <small>Issued: Jan 2025</small>
+                                <a href="http://freecodecamp.org/certification/dannytechstudio/responsive-web-design" target="_blank" rel="noopener noreferrer">
+                                    Verify
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                                        class="lucide lucide-external-link preview-icon">
+                                        <path d="M15 3h6v6" />
+                                        <path d="M10 14 21 3" />
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
+                                    </svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <div class="section-content-wrapper">
+                <span class="badge">● What's Next</span>
+                <h2>Let's Build Something Meaningful Together</h2>
+                <p>
+                    Whether you're looking for a dedicated backend developer to join your engineering team or need a 
+                    reliable partner to architect your next API, I'd love to connect.
+                </p>
+
+                <div class="cta-links-wrapper">
+                    <a href="../index.html#contact" class="cta-links pri">
+                        Let's Discuss Your Project
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-arrow-right preview-icon">
+                            <path d="M5 12h14" />
+                            <path d="m12 5 7 7-7 7" />
+                        </svg>
+                    </a>
+                    
+                    <a href="../index.html#projects" class="cta-links sec">Explore My Works</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-main-wrapper">
+    
+            <div class="footer-top-content">
+                <div class="footer-headline-wrapper">
+                    <div class="footer-logo-wrapper">
+                        <img src="../assets/images/dannytechstudio_favicon.png" alt="DannyTechStudio logo">
+                        <h1 class="logo-text">
+                            <span class="title-part-one">DannyTech</span>
+                            <span class="title-part-two">Studio</span>
+                        </h1>
+                    </div>
+    
+                    <p>From custom backend systems and RESTful APIs to secure authentication and database architecture, I
+                        build reliable software solutions that solve real business problems, improve performance, 
+                        and support long-term business growth.
+                    </p>
+                </div>
+    
+                <div class="footer-nav-links-wrapper">
+    
+                    <ul class="footer-links">
+                        <h3 class="legal">EXPLORE</h3>
+                        <li><a href="#overview">Overview</a></li>
+                        <li><a href="pages/about.html">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Projects</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+    
+                    <ul class="footer-about">
+                        <h3 class="legal">ABOUT</h3>
+                        <li><a href="./pages/about.html#overview">Overview</a></li>
+                        <li><a href="./pages/about.html#skills">Skills</a></li>
+                        <li><a href="./pages/about.html#education">Education</a></li>
+                        <li><a href="./pages/about.html#certifications">Certifications</a></li>
+                    </ul>
+    
+                    <ul class="footer-legal">
+                        <h3 class="legal">LEGAL</h3>
+                        <li><a href="pages/terms_of_service.html" class="disabled-link" aria-disabled="true">Terms of
+                                Service</a></li>
+                        <li><a href="pages/privacy_policy.html" class="disabled-link" aria-disabled="true">Privacy
+                                Policy</a></li>
+                        <li><a href="pages/privacy_policy.html" class="disabled-link" aria-disabled="true">Disclaimer</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+    
+            <div class="footer-bottom-content">
+                <small>© 2026 DannyTechStudio. All Rights Reserved.</small>
+                <small>Backend Solution for your business growth.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/components/theme.js"></script>
+    <script src="../js/components/scroll-reveal.js"></script>
+    <script src="../js/components/filters.js"></script>
+    <script src="../js/components/hamburger.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script>
+        particlesJS("particles-js", {
+            "particles": {
+                "number": {
+                    "value": 100,
+                    "density": { "enable": true, "value_area": 1000 }
+                },
+                "color": { "value": "#00d4ff" },
+                "shape": { "type": "circle" },
+                "opacity": { "value": 0.2 },
+                "size": { "value": 4, "random": true },
+                "line_linked": {
+                    "enable": false,
+                    "distance": 250,
+                    "color": "#00d4ff",
+                    "opacity": 0.1,
+                    "width": 1
+                },
+                "move": {
+                    "enable": true,
+                    "speed": 1,
+                    "direction": "none",
+                    "out_mode": "out"
+                }
+            },
+            "interactivity": {
+                "events": {
+                    "onhover": { "enable": false, "mode": "grab" },
+                    "onclick": { "enable": false, "mode": "push" }
+                },
+                "modes": {
+                    "grab": {
+                        "distance": 200,
+                        "line_linked": { "opacity": 0.7 }
+                    },
+                    "push": { "particles_nb": 4 }
+                }
+            },
+            "retina_detect": true
+        });
+    </script>
+    
+</body>
+</html>
